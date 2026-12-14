@@ -1,0 +1,704 @@
+{
+  "Master Arm Panel": {
+    "MASTER_CAUTION": {
+      "category": "Master Arm Panel",
+      "control_type": "led",
+      "description": "Master Caution Light",
+      "identifier": "MASTER_CAUTION",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_MASTER_CAUTION_A",
+          "address_mask_identifier": "LBD_MASTER_CAUTION_AM",
+          "address_mask_shift_identifier": "LBD_MASTER_CAUTION",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 1,
+          "max_value": 1,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ],
+      "color": "yellow"
+    },
+    "MASTER_WARNING": {
+      "category": "Master Arm Panel",
+      "control_type": "led",
+      "description": "Master Warning Light",
+      "identifier": "MASTER_WARNING",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_MASTER_WARNING_A",
+          "address_mask_identifier": "LBD_MASTER_WARNING_AM",
+          "address_mask_shift_identifier": "LBD_MASTER_WARNING",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 2,
+          "max_value": 1,
+          "shift_by": 1,
+          "suffix": "",
+          "type": "integer"
+        }
+      ],
+      "color": "red"
+    },
+    "MASTER_ARM_READY": {
+      "category": "Master Arm Panel",
+      "control_type": "led",
+      "description": "READY (green)",
+      "identifier": "MASTER_ARM_READY",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_MASTER_ARM_READY_A",
+          "address_mask_identifier": "LBD_MASTER_ARM_READY_AM",
+          "address_mask_shift_identifier": "LBD_MASTER_ARM_READY",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 4,
+          "max_value": 1,
+          "shift_by": 2,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "MASTER_ARM_DISCH": {
+      "category": "Master Arm Panel",
+      "control_type": "led",
+      "description": "DISCH (green)",
+      "identifier": "MASTER_ARM_DISCH",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_MASTER_ARM_DISCH_A",
+          "address_mask_identifier": "LBD_MASTER_ARM_DISCH_AM",
+          "address_mask_shift_identifier": "LBD_MASTER_ARM_DISCH",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 8,
+          "max_value": 1,
+          "shift_by": 3,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    }
+  },
+  "Fire Panel": {
+    "FIRE_LEFT_LT": {
+      "category": "Fire Panel",
+      "control_type": "led",
+      "description": "Left Engine Fire Light",
+      "identifier": "FIRE_LEFT_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_FIRE_LEFT_LT_A",
+          "address_mask_identifier": "LBD_FIRE_LEFT_LT_AM",
+          "address_mask_shift_identifier": "LBD_FIRE_LEFT_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 16,
+          "max_value": 1,
+          "shift_by": 4,
+          "suffix": "",
+          "type": "integer"
+        }
+      ],
+      "color": "red"
+    },
+    "FIRE_RIGHT_LT": {
+      "category": "Fire Panel",
+      "control_type": "led",
+      "description": "Right Engine Fire Light",
+      "identifier": "FIRE_RIGHT_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_FIRE_RIGHT_LT_A",
+          "address_mask_identifier": "LBD_FIRE_RIGHT_LT_AM",
+          "address_mask_shift_identifier": "LBD_FIRE_RIGHT_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 32,
+          "max_value": 1,
+          "shift_by": 5,
+          "suffix": "",
+          "type": "integer"
+        }
+      ],
+      "color": "red"
+    },
+    "FIRE_APU_LT": {
+      "category": "Fire Panel",
+      "control_type": "led",
+      "description": "APU Fire Light",
+      "identifier": "FIRE_APU_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20480,
+          "address_identifier": "LBD_FIRE_APU_LT_A",
+          "address_mask_identifier": "LBD_FIRE_APU_LT_AM",
+          "address_mask_shift_identifier": "LBD_FIRE_APU_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 64,
+          "max_value": 1,
+          "shift_by": 6,
+          "suffix": "",
+          "type": "integer"
+        }
+      ],
+      "color": "red"
+    }
+  },
+  "Caution Light Panel": {
+    "CL_L_GEN": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "L GEN (yellow)",
+      "identifier": "CL_L_GEN",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_L_GEN_A",
+          "address_mask_identifier": "LBD_CL_L_GEN_AM",
+          "address_mask_shift_identifier": "LBD_CL_L_GEN",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 1,
+          "max_value": 1,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_R_GEN": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "R GEN (yellow)",
+      "identifier": "CL_R_GEN",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_R_GEN_A",
+          "address_mask_identifier": "LBD_CL_R_GEN_AM",
+          "address_mask_shift_identifier": "LBD_CL_R_GEN",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 2,
+          "max_value": 1,
+          "shift_by": 1,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_L_BOOST_LO": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "L BOOST LO (yellow)",
+      "identifier": "CL_L_BOOST_LO",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_L_BOOST_LO_A",
+          "address_mask_identifier": "LBD_CL_L_BOOST_LO_AM",
+          "address_mask_shift_identifier": "LBD_CL_L_BOOST_LO",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 4,
+          "max_value": 1,
+          "shift_by": 2,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_R_BOOST_LO": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "R BOOST LO (yellow)",
+      "identifier": "CL_R_BOOST_LO",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_R_BOOST_LO_A",
+          "address_mask_identifier": "LBD_CL_R_BOOST_LO_AM",
+          "address_mask_shift_identifier": "LBD_CL_R_BOOST_LO",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 8,
+          "max_value": 1,
+          "shift_by": 3,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_HYD_1A": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "HYD 1A (yellow)",
+      "identifier": "CL_HYD_1A",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_HYD_1A_A",
+          "address_mask_identifier": "LBD_CL_HYD_1A_AM",
+          "address_mask_shift_identifier": "LBD_CL_HYD_1A",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 16,
+          "max_value": 1,
+          "shift_by": 4,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_HYD_2A": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "HYD 2A (yellow)",
+      "identifier": "CL_HYD_2A",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_HYD_2A_A",
+          "address_mask_identifier": "LBD_CL_HYD_2A_AM",
+          "address_mask_shift_identifier": "LBD_CL_HYD_2A",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 32,
+          "max_value": 1,
+          "shift_by": 5,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_OIL_PRESS": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "OIL PRESS (yellow)",
+      "identifier": "CL_OIL_PRESS",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_OIL_PRESS_A",
+          "address_mask_identifier": "LBD_CL_OIL_PRESS_AM",
+          "address_mask_shift_identifier": "LBD_CL_OIL_PRESS",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 64,
+          "max_value": 1,
+          "shift_by": 6,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_BLEED": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "BLEED AIR (yellow)",
+      "identifier": "CL_BLEED",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_BLEED_A",
+          "address_mask_identifier": "LBD_CL_BLEED_AM",
+          "address_mask_shift_identifier": "LBD_CL_BLEED",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 128,
+          "max_value": 1,
+          "shift_by": 7,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_FUEL_LO": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "FUEL LO (yellow)",
+      "identifier": "CL_FUEL_LO",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_FUEL_LO_A",
+          "address_mask_identifier": "LBD_CL_FUEL_LO_AM",
+          "address_mask_shift_identifier": "LBD_CL_FUEL_LO",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 256,
+          "max_value": 1,
+          "shift_by": 8,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_PITOT_HEAT": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "PITOT HEAT (yellow)",
+      "identifier": "CL_PITOT_HEAT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_PITOT_HEAT_A",
+          "address_mask_identifier": "LBD_CL_PITOT_HEAT_AM",
+          "address_mask_shift_identifier": "LBD_CL_PITOT_HEAT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 512,
+          "max_value": 1,
+          "shift_by": 9,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_CANOPY": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "CANOPY (yellow)",
+      "identifier": "CL_CANOPY",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_CANOPY_A",
+          "address_mask_identifier": "LBD_CL_CANOPY_AM",
+          "address_mask_shift_identifier": "LBD_CL_CANOPY",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 1024,
+          "max_value": 1,
+          "shift_by": 10,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "CL_OXY_LOW": {
+      "category": "Caution Light Panel",
+      "control_type": "led",
+      "description": "OXY LOW (yellow)",
+      "identifier": "CL_OXY_LOW",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20482,
+          "address_identifier": "LBD_CL_OXY_LOW_A",
+          "address_mask_identifier": "LBD_CL_OXY_LOW_AM",
+          "address_mask_shift_identifier": "LBD_CL_OXY_LOW",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 2048,
+          "max_value": 1,
+          "shift_by": 11,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    }
+  },
+  "Landing Gear": {
+    "GEAR_NOSE_LT": {
+      "category": "Landing Gear",
+      "control_type": "led",
+      "description": "Nose Gear Down Light (green)",
+      "identifier": "GEAR_NOSE_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_GEAR_NOSE_LT_A",
+          "address_mask_identifier": "LBD_GEAR_NOSE_LT_AM",
+          "address_mask_shift_identifier": "LBD_GEAR_NOSE_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 1,
+          "max_value": 1,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "GEAR_LEFT_LT": {
+      "category": "Landing Gear",
+      "control_type": "led",
+      "description": "Left Gear Down Light (green)",
+      "identifier": "GEAR_LEFT_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_GEAR_LEFT_LT_A",
+          "address_mask_identifier": "LBD_GEAR_LEFT_LT_AM",
+          "address_mask_shift_identifier": "LBD_GEAR_LEFT_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 2,
+          "max_value": 1,
+          "shift_by": 1,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "GEAR_RIGHT_LT": {
+      "category": "Landing Gear",
+      "control_type": "led",
+      "description": "Right Gear Down Light (green)",
+      "identifier": "GEAR_RIGHT_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_GEAR_RIGHT_LT_A",
+          "address_mask_identifier": "LBD_GEAR_RIGHT_LT_AM",
+          "address_mask_shift_identifier": "LBD_GEAR_RIGHT_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 4,
+          "max_value": 1,
+          "shift_by": 2,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "GEAR_HANDLE_LT": {
+      "category": "Landing Gear",
+      "control_type": "led",
+      "description": "Landing Gear Handle Warning Light",
+      "identifier": "GEAR_HANDLE_LT",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_GEAR_HANDLE_LT_A",
+          "address_mask_identifier": "LBD_GEAR_HANDLE_LT_AM",
+          "address_mask_shift_identifier": "LBD_GEAR_HANDLE_LT",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 8,
+          "max_value": 1,
+          "shift_by": 3,
+          "suffix": "",
+          "type": "integer"
+        }
+      ],
+      "color": "red"
+    }
+  },
+  "AOA Indexer": {
+    "AOA_HIGH": {
+      "category": "AOA Indexer",
+      "control_type": "led",
+      "description": "AOA Indexer High (green)",
+      "identifier": "AOA_HIGH",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_AOA_HIGH_A",
+          "address_mask_identifier": "LBD_AOA_HIGH_AM",
+          "address_mask_shift_identifier": "LBD_AOA_HIGH",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 16,
+          "max_value": 1,
+          "shift_by": 4,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "AOA_NORMAL": {
+      "category": "AOA Indexer",
+      "control_type": "led",
+      "description": "AOA Indexer Normal (yellow)",
+      "identifier": "AOA_NORMAL",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_AOA_NORMAL_A",
+          "address_mask_identifier": "LBD_AOA_NORMAL_AM",
+          "address_mask_shift_identifier": "LBD_AOA_NORMAL",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 32,
+          "max_value": 1,
+          "shift_by": 5,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "AOA_LOW": {
+      "category": "AOA Indexer",
+      "control_type": "led",
+      "description": "AOA Indexer Low (red)",
+      "identifier": "AOA_LOW",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20484,
+          "address_identifier": "LBD_AOA_LOW_A",
+          "address_mask_identifier": "LBD_AOA_LOW_AM",
+          "address_mask_shift_identifier": "LBD_AOA_LOW",
+          "description": "0 if light is off, 1 if light is on",
+          "mask": 64,
+          "max_value": 1,
+          "shift_by": 6,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    }
+  },
+  "Interior Lights": {
+    "CONSOLES_DIMMER": {
+      "category": "Interior Lights",
+      "control_type": "limited_dial",
+      "description": "Console Lights Dimmer Control",
+      "identifier": "CONSOLES_DIMMER",
+      "inputs": [
+        {
+          "description": "set the position of the dial",
+          "interface": "set_state",
+          "max_value": 65535
+        }
+      ],
+      "outputs": [
+        {
+          "address": 20486,
+          "address_identifier": "LBD_CONSOLES_DIMMER_A",
+          "description": "position of the potentiometer",
+          "mask": 65535,
+          "max_value": 65535,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "INST_PNL_DIMMER": {
+      "category": "Interior Lights",
+      "control_type": "limited_dial",
+      "description": "Instrument Panel Lights Dimmer Control",
+      "identifier": "INST_PNL_DIMMER",
+      "inputs": [
+        {
+          "description": "set the position of the dial",
+          "interface": "set_state",
+          "max_value": 65535
+        }
+      ],
+      "outputs": [
+        {
+          "address": 20488,
+          "address_identifier": "LBD_INST_PNL_DIMMER_A",
+          "description": "position of the potentiometer",
+          "mask": 65535,
+          "max_value": 65535,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "FLOOD_DIMMER": {
+      "category": "Interior Lights",
+      "control_type": "limited_dial",
+      "description": "Flood Light Dimmer Control",
+      "identifier": "FLOOD_DIMMER",
+      "inputs": [
+        {
+          "description": "set the position of the dial",
+          "interface": "set_state",
+          "max_value": 65535
+        }
+      ],
+      "outputs": [
+        {
+          "address": 20490,
+          "address_identifier": "LBD_FLOOD_DIMMER_A",
+          "description": "position of the potentiometer",
+          "mask": 65535,
+          "max_value": 65535,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    },
+    "MODE_SW": {
+      "category": "Interior Lights",
+      "control_type": "selector",
+      "description": "Mode Switch, NVG/NITE/DAY",
+      "identifier": "MODE_SW",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20494,
+          "description": "selector position",
+          "mask": 3,
+          "max_value": 2,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    }
+  },
+  "Engine Instruments": {
+    "RPM_L": {
+      "category": "Engine Instruments",
+      "control_type": "analog_gauge",
+      "description": "Left Engine RPM",
+      "identifier": "RPM_L",
+      "inputs": [
+        {
+          "description": "set the position of the dial",
+          "interface": "set_state",
+          "max_value": 65535
+        }
+      ],
+      "outputs": [
+        {
+          "address": 20492,
+          "address_identifier": "LBD_RPM_L_A",
+          "description": "position of the potentiometer",
+          "mask": 65535,
+          "max_value": 65535,
+          "shift_by": 0,
+          "suffix": "",
+          "type": "integer"
+        }
+      ]
+    }
+  },
+  "Radio": {
+    "RADIO_FREQ": {
+      "category": "Radio",
+      "control_type": "display",
+      "description": "Radio Frequency",
+      "identifier": "RADIO_FREQ",
+      "inputs": [],
+      "outputs": [
+        {
+          "address": 20496,
+          "description": "frequency",
+          "max_length": 7,
+          "suffix": "",
+          "type": "string"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "X-Plane 12 generic annunciators",
+  "description": "Standard X-Plane datarefs that most aircraft drive, including the default Laminar fleet. Add-on aircraft may use their own datarefs: copy this file and add them (find names with the DataRefTool plugin).",
+  "lights": [
+    { "name": "MASTER WARNING", "category": "Master", "dataref": "sim/cockpit2/annunciators/master_warning", "color": "red" },
+    { "name": "MASTER CAUTION", "category": "Master", "dataref": "sim/cockpit2/annunciators/master_caution", "color": "amber" },
+    { "name": "STALL", "category": "Master", "dataref": "sim/cockpit2/annunciators/stall_warning", "color": "red" },
+    { "name": "GPWS", "category": "Master", "dataref": "sim/cockpit2/annunciators/GPWS", "color": "red" },
+
+    { "name": "ENG 1 FIRE", "category": "Fire", "dataref": "sim/cockpit2/annunciators/engine_fires[0]", "color": "red" },
+    { "name": "ENG 2 FIRE", "category": "Fire", "dataref": "sim/cockpit2/annunciators/engine_fires[1]", "color": "red" },
+
+    { "name": "LOW VOLTS", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/low_voltage", "color": "amber" },
+    { "name": "LOW VACUUM", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/low_vacuum", "color": "amber" },
+    { "name": "LOW FUEL", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/fuel_quantity", "color": "amber" },
+    { "name": "HYD PRESS", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/hydraulic_pressure", "color": "amber" },
+    { "name": "ICE", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/ice", "color": "amber" },
+    { "name": "PITOT HEAT", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/pitot_heat", "color": "amber" },
+    { "name": "SPEED BRAKE", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/speedbrake", "color": "amber" },
+    { "name": "GEAR UNSAFE", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/gear_unsafe", "color": "red" },
+    { "name": "CABIN ALT", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/cabin_altitude_12500", "color": "red" },
+    { "name": "TRIM OFF", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/electric_trim_off", "color": "amber" },
+    { "name": "XFEED", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/crossfeed_on", "color": "blue" },
+    { "name": "AP DISC", "category": "Annunciator Panel", "dataref": "sim/cockpit2/annunciators/autopilot_disconnect", "color": "red" },
+
+    { "name": "ENG 1 OIL PRESS", "category": "Engines", "dataref": "sim/cockpit2/annunciators/oil_pressure_low[0]", "color": "amber" },
+    { "name": "ENG 2 OIL PRESS", "category": "Engines", "dataref": "sim/cockpit2/annunciators/oil_pressure_low[1]", "color": "amber" },
+    { "name": "ENG 1 FUEL PRESS", "category": "Engines", "dataref": "sim/cockpit2/annunciators/fuel_pressure_low[0]", "color": "amber" },
+    { "name": "ENG 2 FUEL PRESS", "category": "Engines", "dataref": "sim/cockpit2/annunciators/fuel_pressure_low[1]", "color": "amber" },
+    { "name": "GEN 1 OFF", "category": "Engines", "dataref": "sim/cockpit2/annunciators/generator_off[0]", "color": "amber" },
+    { "name": "GEN 2 OFF", "category": "Engines", "dataref": "sim/cockpit2/annunciators/generator_off[1]", "color": "amber" },
+    { "name": "ENG 1 REV", "category": "Engines", "dataref": "sim/cockpit2/annunciators/reverser_on[0]", "color": "green" },
+    { "name": "ENG 2 REV", "category": "Engines", "dataref": "sim/cockpit2/annunciators/reverser_on[1]", "color": "green" },
+
+    { "name": "NOSE GEAR", "category": "Landing Gear", "dataref": "sim/flightmodel2/gear/deploy_ratio[0]", "color": "green", "threshold": 0.99 },
+    { "name": "LEFT GEAR", "category": "Landing Gear", "dataref": "sim/flightmodel2/gear/deploy_ratio[1]", "color": "green", "threshold": 0.99 },
+    { "name": "RIGHT GEAR", "category": "Landing Gear", "dataref": "sim/flightmodel2/gear/deploy_ratio[2]", "color": "green", "threshold": 0.99 },
+
+    { "name": "AP", "category": "Autopilot", "dataref": "sim/cockpit2/annunciators/autopilot", "color": "green" },
+    { "name": "FD", "category": "Autopilot", "dataref": "sim/cockpit2/annunciators/flight_director", "color": "green" },
+    { "name": "YD", "category": "Autopilot", "dataref": "sim/cockpit2/annunciators/yaw_damper", "color": "green" },
+    { "name": "HDG", "category": "Autopilot", "dataref": "sim/cockpit2/autopilot/heading_status", "color": "green", "max": 2, "threshold": 1, "description": "0 off, 1 armed, 2 captured" },
+    { "name": "NAV", "category": "Autopilot", "dataref": "sim/cockpit2/autopilot/nav_status", "color": "green", "max": 2, "threshold": 1, "description": "0 off, 1 armed, 2 captured" },
+    { "name": "APR", "category": "Autopilot", "dataref": "sim/cockpit2/autopilot/approach_status", "color": "green", "max": 2, "threshold": 1, "description": "0 off, 1 armed, 2 captured" },
+    { "name": "ALT", "category": "Autopilot", "dataref": "sim/cockpit2/autopilot/altitude_hold_status", "color": "green", "max": 2, "threshold": 1, "description": "0 off, 1 armed, 2 captured" },
+    { "name": "VS", "category": "Autopilot", "dataref": "sim/cockpit2/autopilot/vvi_status", "color": "green", "max": 2, "threshold": 1, "description": "0 off, 1 armed, 2 captured" },
+
+    { "name": "OUTER MKR", "category": "Marker Beacons", "dataref": "sim/cockpit2/radios/indicators/outer_marker_lit", "color": "blue" },
+    { "name": "MIDDLE MKR", "category": "Marker Beacons", "dataref": "sim/cockpit2/radios/indicators/middle_marker_lit", "color": "amber" },
+    { "name": "INNER MKR", "category": "Marker Beacons", "dataref": "sim/cockpit2/radios/indicators/inner_marker_lit", "color": "white" },
+
+    { "name": "Instrument Backlight", "category": "Lighting", "dataref": "sim/cockpit2/switches/instrument_brightness_ratio[0]", "color": "white", "dimmable": true },
+    { "name": "Panel Flood", "category": "Lighting", "dataref": "sim/cockpit2/switches/panel_brightness_ratio[0]", "color": "white", "dimmable": true },
+    { "name": "BEACON", "category": "Exterior Light Switches", "dataref": "sim/cockpit2/switches/beacon_on", "color": "red" },
+    { "name": "NAV LIGHTS", "category": "Exterior Light Switches", "dataref": "sim/cockpit2/switches/navigation_lights_on", "color": "green" },
+    { "name": "STROBES", "category": "Exterior Light Switches", "dataref": "sim/cockpit2/switches/strobe_lights_on", "color": "white" },
+    { "name": "LANDING", "category": "Exterior Light Switches", "dataref": "sim/cockpit2/switches/landing_lights_on", "color": "white" },
+    { "name": "TAXI", "category": "Exterior Light Switches", "dataref": "sim/cockpit2/switches/taxi_light_on", "color": "white" }
+  ]
+}
