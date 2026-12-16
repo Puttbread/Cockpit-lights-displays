@@ -409,6 +409,8 @@ its switches, and a suggested real part for each switch.
   list is also in [ah-64d-controls.csv](ah-64d-controls.csv) for a spreadsheet.
 - **LED colours:** look at each lamp in DCS (the Light Test button on the interior lights panel
   lights them) and pick LEDs to match.
+- **Panel drawings** (DXF and SVG to cut and engrave) are in
+  [hardware/panels](../hardware/panels/README.md).
 - Left out: the M4 carbine, sun visors, and outside model items (rotor, gun position, external
   lights; those are in the app's DCS lamp list if you want them).
 

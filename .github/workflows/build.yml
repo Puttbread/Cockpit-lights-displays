@@ -35,6 +35,12 @@ jobs:
       - name: Core tests
         run: dotnet test tests/CockpitLightBridge.Core.Tests -c Release
 
+      - name: Panel drawings (AH-64D) are consistent
+        run: |
+          pip install --quiet ezdxf==1.4.5 Hershey-Fonts==2.1.0
+          python3 hardware/panels/generator/make_panels.py
+          git diff --exit-code --stat -- hardware/panels || { echo "Panel files are out of date: run make_panels.py and commit"; exit 1; }
+
       - name: Firmware build + tests in the simavr AVR simulator
         run: firmware/tools/test_firmware.sh artifacts/firmware-test
 

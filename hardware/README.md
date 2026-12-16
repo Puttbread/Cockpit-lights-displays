@@ -3,6 +3,8 @@
 Three ready-to-order boards, plus a library of **design blocks** to build your own
 instrument-specific boards from the same parts.
 
+For the Apache cockpit's panels (DXF and SVG to cut and engrave), see [panels/](panels/README.md).
+
 | Board | Folder | Size | What it is |
 |---|---|---|---|
 | **Nano carrier** | `boards/clb-carrier-nano` | 100 × 80 mm | Arduino Nano socket, 4 LED ports, series resistors, 5 V input |
