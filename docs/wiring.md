@@ -150,18 +150,9 @@ Safety behaviour: the board turns all LEDs off if the PC goes quiet for longer t
 failsafe time (3 s by default), for example if the app closes or the USB cable is pulled.
 It also runs a short lamp test at power-up (you can turn this off).
 
-## 7. Carrier board checklist (for the Phase 3 PCB)
+## 7. Ready-made PCBs
 
-- Socket for a Nano (2× 15-pin female headers), or footprints for both Nano and Pro Micro
-  (the signals are on different pins).
-- 4 × IDC-10 port connectors (pinout above). Optionally, RJ45 footprints in parallel for long
-  runs.
-- 33–100 Ω series resistors on CLK, DATA and each LAT; 10 kΩ pull-up on EN.
-- LED power input (screw terminal), 470 µF bulk capacitor, optional polyfuse.
-- Optional: one DM13A on the carrier itself, as "port 1, board 0", for LEDs mounted on the
-  same panel.
-- Test points for CLK, DATA, LAT1–4 and EN.
-
-Daughter boards get the same DM13A section repeated: chip, REXT, 100 nF, IN/OUT connectors.
-This is the kind of reusable layout block planned for Phase 3, so instrument-specific boards
-can include it.
+The KiCad boards in `hardware/` follow this guide: a Nano carrier with 4 ports, and 16-LED
+DM13A boards (through-hole and SMD) that chain with ribbon cables. Gerbers, parts lists and
+the design blocks for your own instrument boards are described in
+[hardware/README.md](../hardware/README.md).

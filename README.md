@@ -8,7 +8,7 @@ drives real LEDs in your cockpit through an Arduino (Nano or Leonardo) and DM13A
 |---|---|---|
 | 1 | Read lights from DCS (DCS-BIOS) and X-Plane 12, live lamp view, demo mode, sim emulator | **Done** |
 | 2 | Map lights to board outputs, per-aircraft profiles, USB serial output, board firmware | **Done** |
-| 3 | Custom carrier PCB (off-the-shelf microcontroller module + LED drivers) | Planned |
+| 3 | KiCad PCBs: Nano carrier, 16-LED DM13A boards (DIP and SMD), design blocks for your own boards ([hardware/README.md](hardware/README.md)) | **Done** (first revision, not yet built and tested) |
 
 ## Running it
 

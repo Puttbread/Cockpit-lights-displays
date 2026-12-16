@@ -3,3 +3,7 @@ obj/
 .vs/
 *.user
 artifacts/
+hardware/build/
+hardware/boards/*/*.kicad_prl
+hardware/boards/*/*-backups/
+hardware/boards/*/fp-info-cache

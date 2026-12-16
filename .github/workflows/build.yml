@@ -1,5 +1,6 @@
 # Builds and tests everything on every push and pull request.
 # - "Download" the Windows app: open the run in the Actions tab → Artifacts → CockpitLightBridge-win-x64.
+# - PCB gerbers: Artifacts → pcb-fab (the "hardware" job checks every board with ERC and DRC first).
 # - Publish a release: push a tag such as v0.3.0 (git tag v0.3.0 && git push origin v0.3.0).
 name: Build
 
@@ -81,10 +82,34 @@ jobs:
           name: CockpitLightBridge-win-x64
           path: artifacts/CockpitLightBridge-win-x64
 
+  hardware:
+    name: PCBs (KiCad ERC/DRC + fab files)
+    runs-on: ubuntu-24.04
+    container:
+      image: kicad/kicad:9.0.9
+      options: --user root
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: ERC + DRC on the committed boards
+        run: python3 hardware/generator/build.py check all
+
+      - name: Design block library is valid
+        run: python3 hardware/generator/build.py blocks
+
+      - name: Gerbers, drill, BOM, placement, renders
+        run: python3 hardware/generator/build.py fab all
+
+      - name: Upload fab files
+        uses: actions/upload-artifact@v7
+        with:
+          name: pcb-fab
+          path: hardware/fab
+
   release:
     name: GitHub release (tags only)
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [linux-tests, windows]
+    needs: [linux-tests, windows, hardware]
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -99,6 +124,7 @@ jobs:
           zip -qr9 "../CockpitLightBridge-win-x64-${GITHUB_REF_NAME}.zip" CockpitLightBridge-win-x64
           cp firmware-hex/nano/CockpitLightBridge.hex "../CockpitLightBridge-nano-${GITHUB_REF_NAME}.hex"
           cp firmware-hex/leonardo/CockpitLightBridge.hex "../CockpitLightBridge-leonardo-${GITHUB_REF_NAME}.hex"
+          for z in pcb-fab/*/*-gerbers.zip; do cp "$z" "../CockpitLightBridge-$(basename "$z" .zip)-${GITHUB_REF_NAME}.zip"; done
 
       - name: Create release
         env:

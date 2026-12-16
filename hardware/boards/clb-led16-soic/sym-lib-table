@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CockpitLightBridge") (type "KiCad") (uri "${KIPRJMOD}/../../library/CockpitLightBridge.kicad_sym") (options "") (descr "Cockpit Light Bridge parts (DM13A)"))
+)
