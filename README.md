@@ -76,6 +76,12 @@ To make your own (e.g. for the Zibo 737), copy it into **My profiles folder**, e
 | `threshold` | Optional: fully on at or above this value, off below it |
 | `dimmable` | `true` for brightness values (shown as a percentage) |
 
+### Which aircraft?
+
+Any DCS-BIOS aircraft works without setup (F/A-18C, AH-64D, …). X-Plane comes with profiles
+for the default fleet (including the C172), the PC-12 and the C208 Caravan. See
+[docs/aircraft.md](docs/aircraft.md).
+
 ### Demo mode
 
 **Demo (no simulator)** runs an animated made-up aircraft: caution lights, gear cycle, autopilot

@@ -112,7 +112,12 @@ public sealed partial class DcsBiosControlReference
                 if (output.ValueKind != JsonValueKind.Object) continue;
 
                 var maxValue = GetInt(output, "max_value") ?? 1;
-                var isLed = controlType == "led";
+                // Some modules compute lamps in Lua and export them as plain on/off values
+                // (e.g. the AH-64D's CMWS lamps): count those as lamps too, but not the
+                // aircraft's external lights.
+                var isLed = controlType == "led" ||
+                    (controlType == "metadata" && maxValue == 1 && categoryName != "External Aircraft Model" &&
+                     LampWordRegex().IsMatch(description));
                 var isLightLevel = !isLed && includeLightLevels && maxValue >= 255 && LooksLikeLightLevel(identifier, description);
                 if (!isLed && !isLightLevel) continue;
 
@@ -214,6 +219,9 @@ public sealed partial class DcsBiosControlReference
     [GeneratedRegex(@"\b(LIGHTS?|LAMPS?|LTS?|BACKLIGHT|FLOOD|BRIGHT|BRIGHTNESS|BRT|ILLUM|ILLUMINATION|INTENSITY|DIMMER|DIM)\b", RegexOptions.IgnoreCase)]
     private static partial Regex LightWordsRegex();
 
-    [GeneratedRegex(@"\s*\((green|red|amber|yellow|white|blue|orange)\)", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"\s*\(((light|dark|bright)\s+)?(green|red|amber|yellow|white|blue|orange)\)", RegexOptions.IgnoreCase)]
     private static partial Regex ColorNoteRegex();
+
+    [GeneratedRegex(@"\b(light|lamp|indicator)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex LampWordRegex();
 }

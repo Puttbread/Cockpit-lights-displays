@@ -1,0 +1,206 @@
+{
+  "name": "Cessna 208 Caravan (X-Plane 12)",
+  "description": "Single-turboprop, fixed gear, annunciator panel. Lights from X-Plane's standard systems. Neither aircraft is in the default X-Plane 12 fleet as far as I know, and add-on models (Carenado, Thranda, ...) may drive their own annunciator datarefs for some lights: if a light never comes on, find the aircraft's dataref with the DataRefTool plugin and change it in a copy of this file. Legends are functional names; rename them to match your panel.",
+  "lights": [
+    {
+      "name": "MASTER WARNING",
+      "category": "Master",
+      "dataref": "sim/cockpit2/annunciators/master_warning",
+      "color": "red"
+    },
+    {
+      "name": "MASTER CAUTION",
+      "category": "Master",
+      "dataref": "sim/cockpit2/annunciators/master_caution",
+      "color": "amber"
+    },
+    {
+      "name": "STALL",
+      "category": "Master",
+      "dataref": "sim/cockpit2/annunciators/stall_warning",
+      "color": "red"
+    },
+    {
+      "name": "ENGINE FIRE",
+      "category": "Warnings",
+      "dataref": "sim/cockpit2/annunciators/engine_fires[0]",
+      "color": "red"
+    },
+    {
+      "name": "OIL PRESS",
+      "category": "Warnings",
+      "dataref": "sim/cockpit2/annunciators/oil_pressure_low[0]",
+      "color": "red"
+    },
+    {
+      "name": "OIL TEMP",
+      "category": "Cautions",
+      "dataref": "sim/cockpit2/annunciators/oil_temperature_high[0]",
+      "color": "amber"
+    },
+    {
+      "name": "FUEL PRESS LOW",
+      "category": "Cautions",
+      "dataref": "sim/cockpit2/annunciators/fuel_pressure_low[0]",
+      "color": "amber"
+    },
+    {
+      "name": "CHIP DETECTOR",
+      "category": "Cautions",
+      "dataref": "sim/cockpit2/annunciators/chip_detected[0]",
+      "color": "amber"
+    },
+    {
+      "name": "GENERATOR OFF",
+      "category": "Cautions",
+      "dataref": "sim/cockpit2/annunciators/generator_off[0]",
+      "color": "amber"
+    },
+    {
+      "name": "VOLTAGE LOW",
+      "category": "Cautions",
+      "dataref": "sim/cockpit2/annunciators/low_voltage",
+      "color": "amber"
+    },
+    {
+      "name": "STARTER",
+      "category": "Advisories",
+      "dataref": "sim/flightmodel2/engines/starter_is_running[0]",
+      "color": "amber",
+      "description": "Starter energized"
+    },
+    {
+      "name": "IGNITION",
+      "category": "Advisories",
+      "dataref": "sim/cockpit2/annunciators/igniter_on[0]",
+      "color": "green"
+    },
+    {
+      "name": "AUX FUEL PUMP",
+      "category": "Advisories",
+      "dataref": "sim/cockpit2/engine/actuators/fuel_pump_on[0]",
+      "color": "amber"
+    },
+    {
+      "name": "BETA",
+      "category": "Advisories",
+      "dataref": "sim/cockpit2/annunciators/prop_beta[0]",
+      "color": "green",
+      "description": "Propeller in beta / reverse range"
+    },
+    {
+      "name": "EXT POWER",
+      "category": "Advisories",
+      "dataref": "sim/cockpit2/annunciators/external_power_on",
+      "color": "white"
+    },
+    {
+      "name": "RESERVOIR FUEL LOW",
+      "category": "Warnings",
+      "dataref": "sim/cockpit2/annunciators/fuel_quantity",
+      "color": "red",
+      "description": "X-Plane's low-fuel annunciator"
+    },
+    {
+      "name": "DOOR WARNING",
+      "category": "Warnings",
+      "dataref": "sim/cockpit2/annunciators/cabin_door_open",
+      "color": "red"
+    },
+    {
+      "name": "ICE",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/annunciators/ice",
+      "color": "amber",
+      "description": "Ice detected"
+    },
+    {
+      "name": "PITOT HEAT",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/annunciators/pitot_heat",
+      "color": "amber",
+      "description": "X-Plane's pitot heat annunciator"
+    },
+    {
+      "name": "PITOT HEAT ON",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/ice/ice_pitot_heat_on_pilot",
+      "color": "green"
+    },
+    {
+      "name": "INERT SEP",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/annunciators/ice_vane_extend[0]",
+      "color": "green",
+      "description": "Inertial separator (X-Plane: ice vane) open"
+    },
+    {
+      "name": "INERT SEP FAIL",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/annunciators/ice_vane_fail[0]",
+      "color": "amber"
+    },
+    {
+      "name": "PROP DE-ICE",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/ice/ice_prop_heat_on_per_engine[0]",
+      "color": "green"
+    },
+    {
+      "name": "DE-ICE BOOTS",
+      "category": "Ice protection",
+      "dataref": "sim/cockpit2/ice/ice_surface_boot_on",
+      "color": "green"
+    },
+    {
+      "name": "AP",
+      "category": "Autopilot",
+      "dataref": "sim/cockpit2/annunciators/autopilot",
+      "color": "green"
+    },
+    {
+      "name": "YD",
+      "category": "Autopilot",
+      "dataref": "sim/cockpit2/annunciators/yaw_damper",
+      "color": "green"
+    },
+    {
+      "name": "FD",
+      "category": "Autopilot",
+      "dataref": "sim/cockpit2/annunciators/flight_director",
+      "color": "green"
+    },
+    {
+      "name": "AP DISC",
+      "category": "Autopilot",
+      "dataref": "sim/cockpit2/annunciators/autopilot_disconnect",
+      "color": "red"
+    },
+    {
+      "name": "AP TRIM FAIL",
+      "category": "Autopilot",
+      "dataref": "sim/cockpit2/annunciators/autopilot_trim_fail",
+      "color": "amber"
+    },
+    {
+      "name": "Panel lights",
+      "category": "Lighting levels",
+      "dataref": "sim/cockpit2/electrical/panel_brightness_ratio[0]",
+      "color": "white",
+      "max": 1,
+      "dimmable": true,
+      "threshold": 0.02,
+      "description": "Panel backlight knob (0-1). Use as 'Dim with' for backlit panels."
+    },
+    {
+      "name": "Instrument lights",
+      "category": "Lighting levels",
+      "dataref": "sim/cockpit2/electrical/instrument_brightness_ratio[0]",
+      "color": "white",
+      "max": 1,
+      "dimmable": true,
+      "threshold": 0.02,
+      "description": "Instrument lighting knob (0-1)."
+    }
+  ]
+}
