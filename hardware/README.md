@@ -18,7 +18,8 @@ every push.
 
 ## Which LED16 board?
 
-Look at your DM13A chips:
+For an all-through-hole build, use `clb-led16-dip` with the Nano carrier: every part on both
+boards is through-hole. Look at your DM13A chips:
 
 - **24 pins, legs that go through holes, about 32 mm long** → PDIP-24 → `clb-led16-dip`.
 - **24 pins, flat legs, about 15 mm long, 1.27 mm between pins** → SOP-24 → `clb-led16-soic`.
@@ -58,8 +59,8 @@ Leonardo carrier.
 - **J3 LEDS** (2 × 16 header): LED *n* goes between pin K (cathode, OUTn) and pin + (anode,
   VLED). The column numbers are printed on the board.
 - **J4 LED POWER**: the LED supply (+VLED, GND). Its GND is the same as the ribbon's GND.
-- **JP1 VLED=5V** (solder jumper, open when shipped): bridge it to run the LEDs from the
-  ribbon's +5 V instead of J4. Only do this for a few LEDs at low current.
+- **JP1 VLED=5V** (2-pin header): fit a jumper cap to run the LEDs from the ribbon's +5 V
+  instead of J4. Leave it off when J4 has its own supply. Only do this for a few LEDs at low current.
 - **R1 REXT** sets the current of all 16 outputs. 5 kΩ is the value the MobiFlight DM13A
   breakout uses. **Pick it from the REXT table in your datasheet** for the current you want
   (`docs/wiring.md` → REXT). The LEDs need no resistors of their own.
@@ -104,7 +105,7 @@ Artifacts → **pcb-fab**).
 | `DM13A_16ch_THT` | DM13A (PDIP-24), REXT, 100 nF + 10 µF decoupling |
 | `DM13A_16ch_SMD` | The same in SOP-24 with 1206 parts |
 | `LED_board_ports` | IN and OUT IDC-10 connectors, TERM jumper |
-| `LED_header_16` | 2×16 LED header, LED power terminal, 47 µF, VLED=5V jumper |
+| `LED_header_16` | 2×16 LED header, LED power terminal, 47 µF, VLED=5V jumper header |
 | `Controller_port` | One extra controller port with its LAT and RETURN resistors |
 
 The blocks connect through **labels** with matching names (DATA_IN, CLK, LAT, EN, DATA_OUT,

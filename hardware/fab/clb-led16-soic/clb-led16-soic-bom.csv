@@ -6,6 +6,7 @@
 "J2","OUT","Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical","1"
 "J3","LEDS","Connector_PinHeader_2.54mm:PinHeader_2x16_P2.54mm_Vertical","1"
 "J4","LED POWER","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal","1"
+"JP1","VLED=5V","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","1"
 "JP2","TERM","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","1"
 "R1","5k","Resistor_SMD:R_1206_3216Metric","1"
 "U1","DM13A","Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm","1"

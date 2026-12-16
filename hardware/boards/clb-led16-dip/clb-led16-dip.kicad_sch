@@ -3144,194 +3144,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016)
-						(xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016)
-						(xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
@@ -8613,17 +8425,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
+		(lib_id "Connector_Generic:Conn_01x02")
 		(at 160.02 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81cbe340-ca7b-5e66-a6f0-0973813d16d7")
 		(property "Reference" "JP1"
-			(at 160.02 150.368 0)
+			(at 160.02 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8631,14 +8443,14 @@
 			)
 		)
 		(property "Value" "VLED=5V"
-			(at 160.02 154.94 0)
+			(at 160.02 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 160.02 152.4 0)
 			(effects
 				(font
@@ -8656,7 +8468,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, open"
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 160.02 152.4 0)
 			(effects
 				(font
@@ -8682,18 +8494,18 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 152.4)
-			(xy 153.67 152.4)
+			(xy 154.94 152.4)
+			(xy 152.4 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7fc0039-9a8c-5b5d-a427-07277ce031bc")
+		(uuid "440db182-96d8-537e-8067-40cc7d492e1e")
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 153.67 152.4 90)
+		(at 152.4 152.4 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -8702,7 +8514,7 @@
 		(fields_autoplaced yes)
 		(uuid "32d81003-4022-56e6-8aa8-a8e37f89c816")
 		(property "Reference" "#PWR40"
-			(at 157.48 152.4 90)
+			(at 156.21 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8711,7 +8523,7 @@
 			)
 		)
 		(property "Value" "VLED"
-			(at 150.114 152.4 90)
+			(at 148.844 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8719,7 +8531,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 152.4 90)
+			(at 152.4 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8728,7 +8540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 152.4 90)
+			(at 152.4 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8737,7 +8549,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 153.67 152.4 90)
+			(at 152.4 152.4 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8759,18 +8571,18 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 152.4)
-			(xy 166.37 152.4)
+			(xy 154.94 154.94)
+			(xy 152.4 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b9bf1c3-d0c8-5b33-8f9c-75ee8704f62b")
+		(uuid "9c0edab3-6029-5082-a721-da219a2be9bc")
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 166.37 152.4 270)
+		(at 152.4 154.94 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -8779,7 +8591,7 @@
 		(fields_autoplaced yes)
 		(uuid "9cf396e7-c43b-5622-860e-526cb7681496")
 		(property "Reference" "#PWR41"
-			(at 162.56 152.4 90)
+			(at 156.21 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8788,7 +8600,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 169.926 152.4 90)
+			(at 148.844 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8796,7 +8608,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.37 152.4 90)
+			(at 152.4 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8805,7 +8617,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 152.4 90)
+			(at 152.4 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8814,7 +8626,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 166.37 152.4 90)
+			(at 152.4 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8834,7 +8646,7 @@
 			)
 		)
 	)
-	(text "LED power: wire a supply to J4, OR bridge JP1\nto run the LEDs from the ribbon's +5V\n(only for a few LEDs at low current)."
+	(text "LED power: wire a supply to J4, OR fit a jumper cap on JP1\nto run the LEDs from the ribbon's +5V\n(only for a few LEDs at low current)."
 		(exclude_from_sim no)
 		(at 147.32 162.56 0)
 		(effects
@@ -8843,7 +8655,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "3bb29ed9-a576-52e0-9083-3f723db2c1b9")
+		(uuid "aadc6fee-f4b8-54c3-b955-78f304983fb3")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")

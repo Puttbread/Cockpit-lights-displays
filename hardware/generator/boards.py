@@ -102,9 +102,9 @@ def led16_schematic(sch, variant: str):
               pins={"1": "VLED", "2": "GND"})
     sch.place("C3", "Device:C_Polarized", "47uF", 223.52, 152.4, "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
               pins={"1": "VLED", "2": "GND"})
-    sch.place("JP1", "Jumper:SolderJumper_2_Open", "VLED=5V", 160.02, 152.4,
-              "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm", pins={"1": "VLED", "2": "+5V"}, in_bom=False)
-    sch.text(147.32, 162.56, "LED power: wire a supply to J4, OR bridge JP1\nto run the LEDs from the ribbon's +5V\n(only for a few LEDs at low current).", size=1.27)
+    sch.place("JP1", "Connector_Generic:Conn_01x02", "VLED=5V", 160.02, 152.4,
+              "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", pins={"1": "VLED", "2": "+5V"})
+    sch.text(147.32, 162.56, "LED power: wire a supply to J4, OR fit a jumper cap on JP1\nto run the LEDs from the ribbon's +5V\n(only for a few LEDs at low current).", size=1.27)
     sch.pwr_flag("VLED", 205.74, 140.97)
 
     for i, (x, y) in enumerate([(254, 160), (264.16, 160), (254, 172.72), (264.16, 172.72)], 1):
@@ -118,7 +118,7 @@ LED16_W, LED16_H = 74.0, 56.0
 def led16_placement(variant: str) -> dict:
     pl = {
         "J1": (5.0, 15.0, 0), "J2": (66.5, 15.0, 0), "JP2": (57.0, 6.0, 90),
-        "J3": (17.0, 50.5, 90), "J4": (24.0, 8.0, 0), "JP1": (43.5, 7.0, 0), "C3": (49.0, 9.5, 0),
+        "J3": (17.0, 50.5, 90), "J4": (24.0, 8.0, 0), "JP1": (42.0, 7.5, 90), "C3": (49.0, 9.5, 0),
         "H1": (4.0, 4.0, 0), "H2": (70.0, 4.0, 0), "H3": (4.0, 52.0, 0), "H4": (70.0, 52.0, 0),
     }
     if variant == "dip":
@@ -299,8 +299,8 @@ def block_led_header(sch):
               pins={"1": "VLED", "2": "GND"})
     sch.place("C3", "Device:C_Polarized", "47uF", 127.0, 63.5, "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
               pins={"1": "VLED", "2": "GND"})
-    sch.place("JP1", "Jumper:SolderJumper_2_Open", "VLED=5V", 101.6, 88.9,
-              "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm", pins={"1": "VLED", "2": "+5V"}, in_bom=False)
+    sch.place("JP1", "Connector_Generic:Conn_01x02", "VLED=5V", 101.6, 88.9,
+              "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical", pins={"1": "VLED", "2": "+5V"})
     sch.text(20, 24, "On an instrument board, wire each LED (anode to VLED, cathode to OUTn) directly\n"
                      "instead of using J3: replace J3 with your LEDs.", size=1.27)
 
