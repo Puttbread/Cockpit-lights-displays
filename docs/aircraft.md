@@ -15,6 +15,9 @@ DCS-BIOS aircraft therefore works straight away, including the **F/A-18C** and t
 Counts come from the DCS-BIOS modules (`FA-18C_hornet.lua`, `AH-64D.lua`) at the time of
 writing.
 
+For building an Apache cockpit, [ah-64d-panels.md](ah-64d-panels.md) lists every panel in both
+seats with its lamps, its switches and suggested parts.
+
 Tip: for backlit panels, map the panel's LEDs with **Dim with** set to the aircraft's
 console or instrument lighting level. Your panel then follows the cockpit's own dimmer knob.
 

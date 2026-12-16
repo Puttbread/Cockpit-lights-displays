@@ -1,0 +1,672 @@
+Seat,Panel,DCS-BIOS name,Description,DCS-BIOS type,Positions,Part code,Suggested part
+PLT,Master WARNING and CAUTION,PLT_MASTER_WARNING_L,Master Warning Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Master WARNING and CAUTION,PLT_MASTER_CAUTION_L,Master Caution Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Master WARNING and CAUTION,PLT_INTL_MWARN_BTN,Master Warning Button,PushButton,,LPB,Lit pushbutton
+PLT,Master WARNING and CAUTION,PLT_INTL_MCAUTION_BTN,Master Caution Button,PushButton,,LPB,Lit pushbutton
+PLT,Armament panel,PLT_MASTER_ARM_BTN,"A/S Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Armament panel,PLT_MASTER_ARM_ARM_L,Master Arm Armed Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Armament panel,PLT_MASTER_ARM_SAFE_L,Master Arm Safe Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Armament panel,PLT_GROUND_OVERRIDE_BTN,GND ORIDE Pushbutton,PushButton,,LPB,Lit pushbutton
+PLT,Armament panel,PLT_GROUND_OVERRIDE_L,Ground Override Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_ENG1_CVR,ENG 1 Fire Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_ENG1_BTN,ENG 1 Fire Pushbutton,PushButton,,GPB,Guarded pushbutton
+PLT,Fire panel (FIRE DET / EXTG),PLT_ENG_1_FIRE_L,Engine 1 Fire Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_ENG_1_READY_L,Engine 1 Ready Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_APU_CVR,APU Fire Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_APU_BTN,APU Fire Pushbutton,PushButton,,GPB,Guarded pushbutton
+PLT,Fire panel (FIRE DET / EXTG),PLT_APU_FIRE_L,APU Fire Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_APU_READY_L,APU Ready Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_ENG2_CVR,ENG 2 Fire Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_ENG2_BTN,ENG 2 Fire Pushbutton,PushButton,,GPB,Guarded pushbutton
+PLT,Fire panel (FIRE DET / EXTG),PLT_ENG_2_FIRE_L,Engine 2 Fire Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_ENG_2_READY_L,Engine 2 Ready Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_PRIME_EXT,Primary Fire Extinguisher Discharge Pushbutton,PushButton,,LPB,Lit pushbutton
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_EXT_DISCH_PRI_L,Primary Fire Extinguisher Discharge Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_RES_EXT,Reserve Fire Extinguisher Discharge Pushbutton,PushButton,,LPB,Lit pushbutton
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_EXT_DISCH_RES_L,Reserve Fire Extinguisher Discharge Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Fire panel (FIRE DET / EXTG),PLT_FIRE_DETECT_TEST,Fire Detection Circuit Test Switch,Springloaded_3PosTumb,1 / Off / 2,T3M,3-position momentary toggle
+PLT,Emergency panel,PLT_EMERG_GUARD_BTN,Guard Button,PushButton,,LPB,Lit pushbutton
+PLT,Emergency panel,PLT_EMERG_GUARD_L,Emergency Guard Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Emergency panel,PLT_EMERG_XPNDR_BTN,XPNDR Button,PushButton,,LPB,Lit pushbutton
+PLT,Emergency panel,PLT_EMERG_XPNDR_L,Emergency Transponder Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Emergency panel,PLT_EMERG_ZERO_SW,Zeroize Switch,ToggleSwitch,,T2,2-position toggle
+PLT,Emergency panel,PLT_INST_MZERO_CVR,Master Zeroize Switch Cover,ToggleSwitch,,COV,Switch guard
+PLT,Emergency panel,PLT_INST_MZERO_SW,Master Zeroize Switch,ToggleSwitch,,GT,Guarded toggle
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_WCA,Up-Front Display WCA Rocker Switch,RockerSwitch,Down / Off / Up,RCK,Spring-loaded rocker
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_IDM,Up-Front Display IDM Rocker Switch,Springloaded_3PosTumb,Down / Off / Up,T3M,3-position momentary toggle
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_RTS,Up-Front Display RTS Rocker Switch,Springloaded_3PosTumb,Down / Off / Up,T3M,3-position momentary toggle
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_BRT,Up-Front Display Brightness Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_ENT,Up-Front Display ENTER Button,PushButton,,PB,Pushbutton
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_SWAP,Up-Front Display Swap Button,PushButton,,PB,Pushbutton
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_PRESET,Up-Front Display Preset Button,PushButton,,PB,Pushbutton
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_STOPWATCH,"Up-Front Display Stopwatch Button - Press to start/stop, Hold to reset",PushButton,,PB,Pushbutton
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE1,Up-Front Display Line 1,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE2,Up-Front Display Line 2,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE3,Up-Front Display Line 3,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE4,Up-Front Display Line 4,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE5,Up-Front Display Line 5,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE6,Up-Front Display Line 6,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE7,Up-Front Display Line 7,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE8,Up-Front Display Line 8,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE9,Up-Front Display Line 9,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE10,Up-Front Display Line 10,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE11,Up-Front Display Line 11,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE12,Up-Front Display Line 12,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE13,Up-Front Display Line 13,String,,DISP,Display
+PLT,Enhanced up-front display (EUFD),PLT_EUFD_LINE14,Up-Front Display Line 14,String,,DISP,Display
+PLT,Left MPD (multipurpose display),PLT_MPD_L_T1,Left MPD T1 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_T2,Left MPD T2 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_T3,Left MPD T3 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_T4,Left MPD T4 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_T5,Left MPD T5 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_T6,Left MPD T6 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_R1,Left MPD R1 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_R2,Left MPD R2 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_R3,Left MPD R3 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_R4,Left MPD R4 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_R5,Left MPD R5 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_R6,Left MPD R6 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_B1,Left MPD B1/M(Menu) Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_B2,Left MPD B2 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_B3,Left MPD B3 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_B4,Left MPD B4 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_B5,Left MPD B5 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_B6,Left MPD B6 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_L1,Left MPD L1 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_L2,Left MPD L2 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_L3,Left MPD L3 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_L4,Left MPD L4 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_L5,Left MPD L5 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_L6,Left MPD L6 Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_AST,Left MPD Asterisk Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_VID,Left MPD VID Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_COM,Left MPD COM Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_AC,Left MPD A/C Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_TSD,Left MPD TSD Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_WPN,Left MPD WPN Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_FCR,Left MPD FCR Button,PushButton,,PB,Pushbutton
+PLT,Left MPD (multipurpose display),PLT_MPD_L_BRT,Left MPD Brightness Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Left MPD (multipurpose display),PLT_MPD_L_VIDEO,Left MPD Video Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Left MPD (multipurpose display),PLT_MPD_L_MODE,Left MPD Mode Knob,Tumb,3 positions: MONO / NIGHT / DAY,ROT,Rotary switch
+PLT,Right MPD (multipurpose display),PLT_MPD_R_T1,Right MPD T1 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_T2,Right MPD T2 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_T3,Right MPD T3 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_T4,Right MPD T4 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_T5,Right MPD T5 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_T6,Right MPD T6 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_R1,Right MPD R1 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_R2,Right MPD R2 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_R3,Right MPD R3 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_R4,Right MPD R4 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_R5,Right MPD R5 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_R6,Right MPD R6 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_B1,Right MPD B1/M(Menu) Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_B2,Right MPD B2 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_B3,Right MPD B3 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_B4,Right MPD B4 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_B5,Right MPD B5 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_B6,Right MPD B6 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_L1,Right MPD L1 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_L2,Right MPD L2 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_L3,Right MPD L3 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_L4,Right MPD L4 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_L5,Right MPD L5 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_L6,Right MPD L6 Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_AST,Right MPD Asterisk Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_VID,Right MPD VID Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_COM,Right MPD COM Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_AC,Right MPD A/C Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_TSD,Right MPD TSD Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_WPN,Right MPD WPN Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_FCR,Right MPD FCR Button,PushButton,,PB,Pushbutton
+PLT,Right MPD (multipurpose display),PLT_MPD_R_BRT,Right MPD Brightness Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Right MPD (multipurpose display),PLT_MPD_R_VIDEO,Right MPD Video Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Right MPD (multipurpose display),PLT_MPD_R_MODE,Right MPD Mode Knob,Tumb,3 positions: MONO / NIGHT / DAY,ROT,Rotary switch
+PLT,Keyboard unit (KU),PLT_KU_A,Keyboard Unit A Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_B,Keyboard Unit B Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_C,Keyboard Unit C Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_D,Keyboard Unit D Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_E,Keyboard Unit E Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_F,Keyboard Unit F Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_G,Keyboard Unit G Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_H,Keyboard Unit H Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_I,Keyboard Unit I Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_J,Keyboard Unit J Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_K,Keyboard Unit K Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_L,Keyboard Unit L Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_M,Keyboard Unit M Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_N,Keyboard Unit N Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_O,Keyboard Unit O Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_P,Keyboard Unit P Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_Q,Keyboard Unit Q Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_R,Keyboard Unit R Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_S,Keyboard Unit S Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_T,Keyboard Unit T Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_U,Keyboard Unit U Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_V,Keyboard Unit V Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_W,Keyboard Unit W Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_X,Keyboard Unit X Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_Y,Keyboard Unit Y Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_Z,Keyboard Unit Z Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_SLASH,Keyboard Unit / Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_0,Keyboard Unit 0 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_1,Keyboard Unit 1 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_2,Keyboard Unit 2 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_3,Keyboard Unit 3 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_4,Keyboard Unit 4 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_5,Keyboard Unit 5 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_6,Keyboard Unit 6 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_7,Keyboard Unit 7 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_8,Keyboard Unit 8 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_9,Keyboard Unit 9 Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_DOT,Keyboard Unit . Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_SIGN,Keyboard Unit +/- Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_BKS,Keyboard Unit BKS Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_SPC,Keyboard Unit SPC Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_MULTI,Keyboard Unit * Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_DIV,Keyboard Unit / (divide) Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_PLUS,Keyboard Unit + Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_MINUS,Keyboard Unit - Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_CLR,Keyboard Unit CLR Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_LEFT,Keyboard Unit Left Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_RIGHT,Keyboard Unit Right Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_ENT,Keyboard Unit ENTER Key,PushButton,,KEY,Keyboard key
+PLT,Keyboard unit (KU),PLT_KU_BRT,Scratchpad Keyboard Brightness Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Keyboard unit (KU),PLT_KU_DISPLAY,Keyboard Unit Display,String,,DISP,Display
+PLT,Standby instruments (pilot),PLT_SAI_CAGE,"SAI Cage Knob, (LMB) Pull to cage",PushButton,,PB,Pushbutton
+PLT,Standby instruments (pilot),PLT_SAI_PITCH_TRIM,"SAI Cage Knob, (MW) Adjust aircraft reference symbol",Rotary,,ENC,Rotary encoder
+PLT,Standby instruments (pilot),PLT_ALT_SET_KNB,Altimeter Barometric Setting Knob,Potentiometer,,ENC,Rotary encoder
+PLT,Standby instruments (pilot),PLT_SAI_PITCH,SAI Pitch,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_SAI_BANK,SAI Bank,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_SAI_FLAG,SAI Off Flag,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_SAI_POINTER,SAI ArrowPointer,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_SAI_BALL,SAI Slip Ball,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_SAI_TURN,SAI Turn,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_ALT_NEEDLE,Altimeter Needle,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_ALT_1000,Altimeter 1000 Drum,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_ALT_10000,Altimeter 10000 Drum,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_ALT_PRESS_1,Altimeter Pressure 0001 Drum,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_ALT_PRESS_10,Altimeter Pressure 0010 Drum,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_ALT_PRESS_1100,Altimeter Pressure 1100 Drum,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_IAS_NEEDLE,Standby Airspeed Indicator Needle,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_FREE_AIR_TEMP,Free Air Temperature Gage,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_STANDBY_COMPASS_HDG,Standby Compass Heading,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_STANDBY_COMPASS_PITCH,Standby Compass Pitch,Float,,GAUGE,Gauge
+PLT,Standby instruments (pilot),PLT_STANDBY_COMPASS_BANK,Standby Compass Bank,Float,,GAUGE,Gauge
+PLT,CMWS control panel (pilot),PLT_CMWS_VOL,CMWS Audio Volume Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,CMWS control panel (pilot),PLT_CMWS_LAMP,CMWS Lamp Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,CMWS control panel (pilot),PLT_CMWS_ARM,CMWS Flare Squibs Switch,ToggleSwitch,SAFE / ARM,T2,2-position toggle
+PLT,CMWS control panel (pilot),PLT_CMWS_MODE,CMWS Mode Switch,ToggleSwitch,NAV / CMWS,T2,2-position toggle
+PLT,CMWS control panel (pilot),PLT_CMWS_BYPASS,CMWS Operation Switch,ToggleSwitch,AUTO / BYPASS,T2,2-position toggle
+PLT,CMWS control panel (pilot),PLT_CMWS_JETT_CVR,CMWS Flare Jettison Switch Cover,ToggleSwitch,,COV,Switch guard
+PLT,CMWS control panel (pilot),PLT_CMWS_JETT,CMWS Flare Jettison Switch,ToggleSwitch,,GT,Guarded toggle
+PLT,CMWS control panel (pilot),PLT_CMWS_PAGE,CMWS Display Page (NONE/MAIN/TEST),String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_FLARE_LETTER,Flare Letter (F),String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_FLARE_COUNT,Flare Count,String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_CHAFF_LETTER,Chaff Letter (C),String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_CHAFF_COUNT,Chaff Count,String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_BIT_LINE_1,Bit test line 1 ('BIT'/'SYS'),String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_BIT_LINE_2,Bit test line 2 ('I/P'/'PASS'),String,,DISP,Display
+PLT,CMWS control panel (pilot),PLT_CMWS_R_BRT_L,"R light, bright (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_R_DIM_L,"R light, dim (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_D_BRT_L,"D light, bright (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_D_DIM_L,"D light, dim (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_FWD_LEFT_BRT_L,"Forward left sector lights, bright (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_AFT_LEFT_BRT_L,"Aft left sector lights, bright (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_AFT_RIGHT_BRT_L,"Aft right sector lights, bright (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_FWD_RIGHT_BRT_L,"Forward right sector lights, bright (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_FWD_LEFT_DIM_L,"Forward left sector lights, dim (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_AFT_LEFT_DIM_L,"Aft left sector lights, dim (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_AFT_RIGHT_DIM_L,"Aft right sector lights, dim (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_FWD_RIGHT_DIM_L,"Forward right sector lights, dim (orange)",IntegerFromGetter,,LAMP,Lamp
+PLT,CMWS control panel (pilot),PLT_CMWS_PW,CMWS PWR Switch,Springloaded_3PosTumb,Off / On / Test,T3P,"3-position toggle, one side momentary"
+PLT,NVS mode switch,PLT_NVS_MODE,NVS MODE Switch,3PosTumb,OFF / NORM / FIXED,T3,3-position toggle
+PLT,Video control panel (pilot),PLT_VIDEO_IHADSS_BRT,IHADSS BRT Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Video control panel (pilot),PLT_VIDEO_IHADSS_CON,IHADSS CON Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Video control panel (pilot),PLT_VIDEO_SYM_BRT,SYM BRT Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Video control panel (pilot),PLT_VIDEO_FLIR_LVL,FLIR LVL Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Video control panel (pilot),PLT_VIDEO_FLIR_GAIN,FLIR GAIN Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Video control panel (pilot),PLT_VIDEO_AUTO_CON,Automatic Contrast Mode Switch,ToggleSwitch,,T2,2-position toggle
+PLT,Left console: jettison panel,PLT_JETT_STORE_LW,"L TIP Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Left console: jettison panel,PLT_JETT_L_TIP_L,Jettison Left Tip Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: jettison panel,PLT_JETT_STORE_LO,"L OUTBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Left console: jettison panel,PLT_JETT_L_OUTBOARD_L,Jettison Left Outboard Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: jettison panel,PLT_JETT_STORE_LI,"L INBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Left console: jettison panel,PLT_JETT_L_INBOARD_L,Jettison Left Inboard Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: jettison panel,PLT_JETT_STORE_RI,"R INBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Left console: jettison panel,PLT_JETT_R_INBOARD_L,Jettison Right Inboard Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: jettison panel,PLT_JETT_STORE_RO,"R OUTBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Left console: jettison panel,PLT_JETT_R_OUTBOARD_L,Jettison Right Outboard Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: jettison panel,PLT_JETT_STORE_RW,"R TIP Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+PLT,Left console: jettison panel,PLT_JETT_R_TIP_L,Jettison Right Tip Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: jettison panel,PLT_JETT_BTN,JETT Pushbutton,PushButton,,PB,Pushbutton
+PLT,Left console: EMERG HYD and TAIL WHEEL,PLT_EMERG_HYD_BTN,EMERG HYD Pushbutton,PushButton,,LPB,Lit pushbutton
+PLT,Left console: EMERG HYD and TAIL WHEEL,PLT_EMERG_HYD_L,Emergency Hydraulics Indicator,IndicatorLight,,LAMP,Lamp
+PLT,Left console: EMERG HYD and TAIL WHEEL,PLT_T_WHEEL_UNLOCK_BTN,"TAIL WHEEL Pushbutton, LOCK/UNLOCK",PushButton,,LPB,Lit pushbutton
+PLT,Left console: EMERG HYD and TAIL WHEEL,PLT_T_WHEEL_UNLOCK_L,Tail Wheel Unlock Indicator,IndicatorLight,,LAMP,Lamp
+PLT,"Left console: APU, engine start, rotor brake (pilot)",PLT_APU_BTN_CVR,APU Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+PLT,"Left console: APU, engine start, rotor brake (pilot)",PLT_APU_BTN,APU Pushbutton,PushButton,,GPB,Guarded pushbutton
+PLT,"Left console: APU, engine start, rotor brake (pilot)",PLT_APU_L,APU On Indicator,IndicatorLight,,LAMP,Lamp
+PLT,"Left console: APU, engine start, rotor brake (pilot)",PLT_ENG1_START,No.1 Engine Start Switch,Springloaded_3PosTumb,IGN ORIDE / OFF / START,T3M,3-position momentary toggle
+PLT,"Left console: APU, engine start, rotor brake (pilot)",PLT_ENG2_START,No.2 Engine Start Switch,Springloaded_3PosTumb,IGN ORIDE / OFF / START,T3M,3-position momentary toggle
+PLT,"Left console: APU, engine start, rotor brake (pilot)",PLT_ROTOR_BRK,Rotor Brake Switch,3PosTumb,LOCK / BRK / OFF,T3,3-position toggle
+PLT,Left console: power levers,PLT_ENG_L_PW_LVR,Power Lever Smoothly (Left),Potentiometer,,LVR,Lever
+PLT,Left console: power levers,PLT_ENG_R_PW_LVR,Power Lever Smoothly (Right),Potentiometer,,LVR,Lever
+PLT,Left console: power levers,PLT_ENG_L_PW_LVR_LIFT,Power Lever Finger Lift (Left),InputOnlySetStatePushButton,,MSW,Microswitch
+PLT,Left console: power levers,PLT_ENG_R_PW_LVR_LIFT,Power Lever Finger Lift (Right),InputOnlySetStatePushButton,,MSW,Microswitch
+PLT,Left console: power levers,PLT_ENG_L_PW_LVR_IDLE,Power Lever Idle/Off (Left),LoSetCommand2Pos,,MSW,Microswitch
+PLT,Left console: power levers,PLT_ENG_R_PW_LVR_IDLE,Power Lever Idle/Off (Right),LoSetCommand2Pos,,MSW,Microswitch
+PLT,Left console: power levers,PLT_PW_LVR_FRIC,Power Lever Friction Adjustment Lever,Potentiometer,,LVR,Lever
+PLT,COMM panel,PLT_COM_VHF_VOL,VHF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_VHF_PW,VHF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_UHF_VOL,UHF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_UHF_PW,UHF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_FM1_VOL,FM1 Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_FM1_PW,FM1 Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_FM2_VOL,FM2 Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_FM2_PW,FM2 Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_HF_VOL,HF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_HF_PW,HF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_IFF_VOL,IFF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_RLWR_VOL,RLWR Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_ATA_VOL,ATA Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_VCR_VOL,VCR Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_VCR_PW,VCR Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_ADF_VOL,ADF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_ADF_PW,ADF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+PLT,COMM panel,PLT_COM_MASTER_VOL,MASTER Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_SENS_KNB,SENS Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,COMM panel,PLT_COM_VHF_SQL,VHF Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+PLT,COMM panel,PLT_COM_UHF_SQL,UHF Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+PLT,COMM panel,PLT_COM_FM1_SQL,FM1 Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+PLT,COMM panel,PLT_COM_FM2_SQL,FM2 Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+PLT,COMM panel,PLT_COM_HF_SQL,HF Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+PLT,COMM panel,PLT_COM_ICS_MODE,ICS Mode Switch,3PosTumb,HOT MIC / VOX / PTT,T3,3-position toggle
+PLT,COMM panel,PLT_COM_IDENT_BTN,IDENT Button,PushButton,,PB,Pushbutton
+PLT,Generator panel (pilot),PLT_GEN_RESET,Generator Reset Switch,Springloaded_3PosTumb,GEN 1 / Off / GEN 2,T3M,3-position momentary toggle
+PLT,Generator panel (pilot),PLT_CHK_OSPD_ENG_A,CKT A Check Overspeed Test Switch,Springloaded_3PosTumb,ENG 2 / Off / ENG 1,T3M,3-position momentary toggle
+PLT,Generator panel (pilot),PLT_CHK_OSPD_ENG_B,CKT B Check Overspeed Test Switch,Springloaded_3PosTumb,ENG 2 / Off / ENG 1,T3M,3-position momentary toggle
+PLT,External lights panel (pilot),PLT_EXTL_NAV_L_SW,Navigation Lights Switch,3PosTumb,DIM / OFF / BRT,T3,3-position toggle
+PLT,External lights panel (pilot),PLT_EXTL_FROMATION_L_KNB,Formation Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,External lights panel (pilot),PLT_EXTL_ACOL_L_SW,Anti-Collision Lights Switch,3PosTumb,RED / OFF / WHT,T3,3-position toggle
+PLT,Interior lights panel,PLT_INTL_SIGNAL_L_KNB,Signal Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Interior lights panel,PLT_INTL_PRIMARY_L_KNB,Primary Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Interior lights panel,PLT_INTL_FLOOD_L_KNB,Flood Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Interior lights panel,PLT_INTL_STBYINST_L_KNB,Standby Instrument Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+PLT,Interior lights panel,PLT_INTL_TEST_BTN,Light Test Button,PushButton,,PB,Pushbutton
+PLT,Interior lights panel,PLT_INT_PANEL_L,Panel Lighting (light green),Float,,LEVEL,Lighting level
+PLT,Interior lights panel,PLT_INT_FLOOD_L,Flood Lighting (light green),Float,,LEVEL,Lighting level
+PLT,Interior lights panel,PLT_INT_GAUGES_L,Gauges Lighting (light green),Float,,LEVEL,Lighting level
+PLT,Interior lights panel,PLT_SIGNAL_L,Signal Light (multi color),Float,,LEVEL,Lighting level
+PLT,Other cockpit controls,PLT_MASTER_IGN_SW,Master Ignition Switch,Tumb,3 positions: OFF / BATT / EXT PWR,ROT,Rotary switch
+PLT,Other cockpit controls,PLT_PARK_BRAKE,Parking Brake Handle,ToggleSwitch,Stow / Pull,MSW,Microswitch
+PLT,Other cockpit controls,PLT_WIPER_SW,Wiper Control Switch,Tumb,4 positions: PARK / OFF / LO / HI,ROT,Rotary switch
+PLT,Other cockpit controls,PLT_DEFOG_BTN,Defog Button,PushButton,,PB,Pushbutton
+PLT,Other cockpit controls,PLT_CANOPY,Canopy,ToggleSwitch,CLOSE / OPEN,MSW,Microswitch
+PLT,Cyclic grip,PLT_CYCLIC_TRIGGER_COVER,Weapons Trigger Guard,ToggleSwitch,,COV,Switch guard
+PLT,Cyclic grip,PLT_CYCLIC_TRIGGER,Weapons Trigger,Springloaded_3PosTumbWithRange,Off / Half / Full,TRG,Two-stage trigger
+PLT,Cyclic grip,PLT_CYCLIC_TRIM_UD,Force Trim/Hold Mode Switch U/D,Springloaded_3PosTumb,D / Off / R,HAT,Hat switch
+PLT,Cyclic grip,PLT_CYCLIC_TRIM_LR,Force Trim/Hold Mode Switch L/R,Springloaded_3PosTumb,AT / Off / A,HAT,Hat switch
+PLT,Cyclic grip,PLT_CYCLIC_WEAPON_UD,Weapons Action Switch U/D,Springloaded_3PosTumb,A / Off / G,HAT,Hat switch
+PLT,Cyclic grip,PLT_CYCLIC_WEAPON_LR,Weapons Action Switch L/R,Springloaded_3PosTumb,M / Off / R,HAT,Hat switch
+PLT,Cyclic grip,PLT_CYCLIC_SYMBOLOGY,Symbology Select Switch,Springloaded_3PosTumb,HB / Off / CT,T3M,3-position momentary toggle
+PLT,Cyclic grip,PLT_CYCLIC_SYMBOLOGY_PRESS,Symbology Select Switch - Depress,PushButton,,PB,Pushbutton
+PLT,Cyclic grip,PLT_CYCLIC_RTS,PTT/RTS Switch -,Springloaded_3PosTumb,RADIO / Off / ICS,T3M,3-position momentary toggle
+PLT,Cyclic grip,PLT_CYCLIC_RTS_PRESS,PTT/RTS Switch - Depress,InputOnlyPushButton,,MSW,Microswitch
+PLT,Cyclic grip,PLT_CYCLIC_FMC_RELEASE,FMC Release Button,PushButton,,PB,Pushbutton
+PLT,Cyclic grip,PLT_CYCLIC_CHAFF,Chaff Dispense,PushButton,,PB,Pushbutton
+PLT,Cyclic grip,PLT_CYCLIC_FLARE,Flare Dispense,PushButton,,PB,Pushbutton
+PLT,Cyclic grip,PLT_CYCLIC_ATA_CAGE,ATA Missile Cage/Uncage Button,PushButton,,PB,Pushbutton
+PLT,Collective flight grip,PLT_COLLECTIVE_JETTISON_COVER,Emergency Jettison Guard,ToggleSwitch,,COV,Switch guard
+PLT,Collective flight grip,PLT_COLLECTIVE_JETTISON,Emergency Jettison Switch,PushButton,,GPB,Guarded pushbutton
+PLT,Collective flight grip,PLT_COLLECTIVE_NVS_SELECT,NVS Select Switch,Springloaded_3PosTumb,PNVS / Off / TADS,T3M,3-position momentary toggle
+PLT,Collective flight grip,PLT_COLLECTIVE_BS_PLRT,Boresight/Polarity Switch,Springloaded_3PosTumb,B/S / Off / PLRT,T3M,3-position momentary toggle
+PLT,Collective flight grip,PLT_COLLECTIVE_STAB_CONTROL,Stabilator Control Switch,Springloaded_3PosTumb,NU / Off / ND,T3M,3-position momentary toggle
+PLT,Collective flight grip,PLT_COLLECTIVE_STAB_RESET,Stabilator Control Switch - Reset,PushButton,,PB,Pushbutton
+PLT,Collective flight grip,PLT_COLLECTIVE_SEARCHLIGHT,Searchlight,Springloaded_3PosTumb,STOW / Off / ON,T3M,3-position momentary toggle
+PLT,Collective flight grip,PLT_COLLECTIVE_SEARCHLIGHT_UD,Searchlight Position U/D,Springloaded_3PosTumb,RET / Off / EXT,HAT,Hat switch
+PLT,Collective flight grip,PLT_COLLECTIVE_SEARCHLIGHT_LR,Searchlight Position L/R,Springloaded_3PosTumb,L / Off / R,HAT,Hat switch
+PLT,Collective flight grip,PLT_COLLECTIVE_CHOP_COVER,CHOP Button Guard,ToggleSwitch,,COV,Switch guard
+PLT,Collective flight grip,PLT_COLLECTIVE_CHOP,CHOP Button,PushButton,,GPB,Guarded pushbutton
+PLT,Collective flight grip,PLT_COLLECTIVE_TAIL_WHEEL,Tail Wheel Lock/Unlock,PushButton,,PB,Pushbutton
+PLT,Collective flight grip,PLT_COLLECTIVE_BUCS_COVER,BUCS Trigger Guard,ToggleSwitch,,COV,Switch guard
+PLT,Collective flight grip,PLT_COLLECTIVE_BUCS,BUCS Trigger,PushButton,,GPB,Guarded pushbutton
+PLT,Collective mission grip,PLT_COLLECTIVE_FCR_SCAN_SIZE_UD,FCR Scan Size Switch U/D,Springloaded_3PosTumb,M / Off / Z,HAT,Hat switch
+PLT,Collective mission grip,PLT_COLLECTIVE_FCR_SCAN_SIZE_LR,FCR Scan Size Switch L/R,Springloaded_3PosTumb,N / Off / W,HAT,Hat switch
+PLT,Collective mission grip,PLT_COLLECTIVE_SIGHT_SELECT_UD,Sight Select Switch U/D,Springloaded_3PosTumb,LINK / Off / HMD,HAT,Hat switch
+PLT,Collective mission grip,PLT_COLLECTIVE_SIGHT_SELECT_LR,Sight Select Switch L/R,Springloaded_3PosTumb,FCR / Off / TADS,HAT,Hat switch
+PLT,Collective mission grip,PLT_COLLECTIVE_FCR_MODE_UD,FCR Mode Switch U/D,Springloaded_3PosTumb,ATM / Off / GTM,HAT,Hat switch
+PLT,Collective mission grip,PLT_COLLECTIVE_FCR_MODE_LR,FCR Mode Switch L/R,Springloaded_3PosTumb,TPM / Off / RMAP,HAT,Hat switch
+PLT,Collective mission grip,PLT_COLLECTIVE_CURSOR_UD,Cursor Controller U/D,Potentiometer,,STK,Thumbstick
+PLT,Collective mission grip,PLT_COLLECTIVE_CURSOR_LR,Cursor Controller L/R,Potentiometer,,STK,Thumbstick
+PLT,Collective mission grip,PLT_COLLECTIVE_CURSOR_ENTER,Cursor Enter,PushButton,,PB,Pushbutton
+PLT,Collective mission grip,PLT_COLLECTIVE_ALT_CURSOR_ENTER,Alternate Cursor Enter,PushButton,,PB,Pushbutton
+PLT,Collective mission grip,PLT_COLLECTIVE_CURSOR_DISPLAY,Cursor Display Select Button,PushButton,,PB,Pushbutton
+PLT,Collective mission grip,PLT_COLLECTIVE_FCR_SCAN,FCR Scan Switch,Springloaded_3PosTumb,Continuous / Off / Single,T3M,3-position momentary toggle
+PLT,Collective mission grip,PLT_COLLECTIVE_CUED_SEARCH,CUED Search Switch,PushButton,,PB,Pushbutton
+PLT,Collective mission grip,PLT_COLLECTIVE_MISSILE_ADVANCE,Missile Advance Switch,PushButton,,PB,Pushbutton
+CPG,Master WARNING and CAUTION,CPG_MASTER_WARNING_L,Master Warning Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Master WARNING and CAUTION,CPG_MASTER_CAUTION_L,Master Caution Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Master WARNING and CAUTION,CPG_INTL_MWARN_BTN,Master Warning Button,PushButton,,LPB,Lit pushbutton
+CPG,Master WARNING and CAUTION,CPG_INTL_MCAUTION_BTN,Master Caution Button,PushButton,,LPB,Lit pushbutton
+CPG,Armament panel,CPG_MASTER_ARM_BTN,"A/S Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Armament panel,CPG_MASTER_ARM_ARM_L,Master Arm Armed Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Armament panel,CPG_MASTER_ARM_SAFE_L,Master Arm Safe Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Armament panel,CPG_GROUND_OVERRIDE_BTN,GND ORIDE Pushbutton,PushButton,,LPB,Lit pushbutton
+CPG,Armament panel,CPG_GROUND_OVERRIDE_L,Ground Override Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_ENG1_CVR,ENG 1 Fire Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_ENG1_BTN,ENG 1 Fire Pushbutton,PushButton,,GPB,Guarded pushbutton
+CPG,Fire panel (FIRE DET / EXTG),CPG_ENG_1_FIRE_L,Engine 1 Fire Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_ENG_1_READY_L,Engine 1 Ready Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_APU_CVR,APU Fire Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_APU_BTN,APU Fire Pushbutton,PushButton,,GPB,Guarded pushbutton
+CPG,Fire panel (FIRE DET / EXTG),CPG_APU_FIRE_L,APU Fire Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_APU_READY_L,APU Ready Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_ENG2_CVR,ENG 2 Fire Pushbutton Cover,ToggleSwitch,,COV,Switch guard
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_ENG2_BTN,ENG 2 Fire Pushbutton,PushButton,,GPB,Guarded pushbutton
+CPG,Fire panel (FIRE DET / EXTG),CPG_ENG_2_FIRE_L,Engine 2 Fire Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_ENG_2_READY_L,Engine 2 Ready Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_PRIME_EXT,Primary Fire Extinguisher Discharge Pushbutton,PushButton,,LPB,Lit pushbutton
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_EXT_DISCH_PRI_L,Primary Fire Extinguisher Discharge Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_RES_EXT,Reserve Fire Extinguisher Discharge Pushbutton,PushButton,,LPB,Lit pushbutton
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_EXT_DISCH_RES_L,Reserve Fire Extinguisher Discharge Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Fire panel (FIRE DET / EXTG),CPG_FIRE_DETECT_TEST,Fire Detection Circuit Test Switch,Springloaded_3PosTumb,1 / Off / 2,T3M,3-position momentary toggle
+CPG,Emergency panel,CPG_EMERG_GUARD_BTN,Guard Button,PushButton,,LPB,Lit pushbutton
+CPG,Emergency panel,CPG_EMERG_GUARD_L,Emergency Guard Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Emergency panel,CPG_EMERG_XPNDR_BTN,XPNDR Button,PushButton,,LPB,Lit pushbutton
+CPG,Emergency panel,CPG_EMERG_XPNDR_L,Emergency Transponder Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Emergency panel,CPG_EMERG_ZERO_SW,Zeroize Switch,ToggleSwitch,,T2,2-position toggle
+CPG,Emergency panel,CPG_INST_MZERO_CVR,Master Zeroize Switch Cover,ToggleSwitch,,COV,Switch guard
+CPG,Emergency panel,CPG_INST_MZERO_SW,Master Zeroize Switch,ToggleSwitch,,GT,Guarded toggle
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_WCA,Up-Front Display WCA Rocker Switch,RockerSwitch,Down / Off / Up,RCK,Spring-loaded rocker
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_IDM,Up-Front Display IDM Rocker Switch,Springloaded_3PosTumb,Down / Off / Up,T3M,3-position momentary toggle
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_RTS,Up-Front Display RTS Rocker Switch,Springloaded_3PosTumb,Down / Off / Up,T3M,3-position momentary toggle
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_BRT,Up-Front Display Brightness Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_ENT,Up-Front Display ENTER Button,PushButton,,PB,Pushbutton
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_SWAP,Up-Front Display Swap Button,PushButton,,PB,Pushbutton
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_PRESET,Up-Front Display Preset Button,PushButton,,PB,Pushbutton
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_STOPWATCH,"Up-Front Display Stopwatch Button - Press to start/stop, Hold to reset",PushButton,,PB,Pushbutton
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE1,Up-Front Display Line 1,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE2,Up-Front Display Line 2,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE3,Up-Front Display Line 3,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE4,Up-Front Display Line 4,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE5,Up-Front Display Line 5,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE6,Up-Front Display Line 6,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE7,Up-Front Display Line 7,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE8,Up-Front Display Line 8,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE9,Up-Front Display Line 9,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE10,Up-Front Display Line 10,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE11,Up-Front Display Line 11,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE12,Up-Front Display Line 12,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE13,Up-Front Display Line 13,String,,DISP,Display
+CPG,Enhanced up-front display (EUFD),CPG_EUFD_LINE14,Up-Front Display Line 14,String,,DISP,Display
+CPG,Left MPD (multipurpose display),CPG_MPD_L_T1,Left MPD T1 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_T2,Left MPD T2 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_T3,Left MPD T3 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_T4,Left MPD T4 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_T5,Left MPD T5 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_T6,Left MPD T6 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_R1,Left MPD R1 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_R2,Left MPD R2 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_R3,Left MPD R3 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_R4,Left MPD R4 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_R5,Left MPD R5 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_R6,Left MPD R6 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_B1,Left MPD B1/M(Menu) Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_B2,Left MPD B2 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_B3,Left MPD B3 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_B4,Left MPD B4 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_B5,Left MPD B5 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_B6,Left MPD B6 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_L1,Left MPD L1 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_L2,Left MPD L2 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_L3,Left MPD L3 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_L4,Left MPD L4 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_L5,Left MPD L5 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_L6,Left MPD L6 Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_AST,Left MPD Asterisk Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_VID,Left MPD VID Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_COM,Left MPD COM Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_AC,Left MPD A/C Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_TSD,Left MPD TSD Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_WPN,Left MPD WPN Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_FCR,Left MPD FCR Button,PushButton,,PB,Pushbutton
+CPG,Left MPD (multipurpose display),CPG_MPD_L_BRT,Left MPD Brightness Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Left MPD (multipurpose display),CPG_MPD_L_VIDEO,Left MPD Video Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Left MPD (multipurpose display),CPG_MPD_L_MODE,Left MPD Mode Knob,Tumb,3 positions: MONO / NIGHT / DAY,ROT,Rotary switch
+CPG,Right MPD (multipurpose display),CPG_MPD_R_T1,Right MPD T1 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_T2,Right MPD T2 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_T3,Right MPD T3 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_T4,Right MPD T4 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_T5,Right MPD T5 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_T6,Right MPD T6 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_R1,Right MPD R1 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_R2,Right MPD R2 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_R3,Right MPD R3 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_R4,Right MPD R4 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_R5,Right MPD R5 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_R6,Right MPD R6 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_B1,Right MPD B1/M(Menu) Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_B2,Right MPD B2 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_B3,Right MPD B3 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_B4,Right MPD B4 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_B5,Right MPD B5 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_B6,Right MPD B6 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_L1,Right MPD L1 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_L2,Right MPD L2 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_L3,Right MPD L3 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_L4,Right MPD L4 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_L5,Right MPD L5 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_L6,Right MPD L6 Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_AST,Right MPD Asterisk Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_VID,Right MPD VID Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_COM,Right MPD COM Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_AC,Right MPD A/C Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_TSD,Right MPD TSD Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_WPN,Right MPD WPN Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_FCR,Right MPD FCR Button,PushButton,,PB,Pushbutton
+CPG,Right MPD (multipurpose display),CPG_MPD_R_BRT,Right MPD Brightness Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Right MPD (multipurpose display),CPG_MPD_R_VIDEO,Right MPD Video Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Right MPD (multipurpose display),CPG_MPD_R_MODE,Right MPD Mode Knob,Tumb,3 positions: MONO / NIGHT / DAY,ROT,Rotary switch
+CPG,Keyboard unit (KU),CPG_KU_A,Keyboard Unit A Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_B,Keyboard Unit B Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_C,Keyboard Unit C Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_D,Keyboard Unit D Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_E,Keyboard Unit E Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_F,Keyboard Unit F Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_G,Keyboard Unit G Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_H,Keyboard Unit H Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_I,Keyboard Unit I Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_J,Keyboard Unit J Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_K,Keyboard Unit K Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_L,Keyboard Unit L Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_M,Keyboard Unit M Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_N,Keyboard Unit N Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_O,Keyboard Unit O Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_P,Keyboard Unit P Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_Q,Keyboard Unit Q Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_R,Keyboard Unit R Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_S,Keyboard Unit S Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_T,Keyboard Unit T Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_U,Keyboard Unit U Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_V,Keyboard Unit V Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_W,Keyboard Unit W Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_X,Keyboard Unit X Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_Y,Keyboard Unit Y Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_Z,Keyboard Unit Z Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_SLASH,Keyboard Unit / Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_0,Keyboard Unit 0 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_1,Keyboard Unit 1 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_2,Keyboard Unit 2 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_3,Keyboard Unit 3 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_4,Keyboard Unit 4 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_5,Keyboard Unit 5 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_6,Keyboard Unit 6 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_7,Keyboard Unit 7 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_8,Keyboard Unit 8 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_9,Keyboard Unit 9 Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_DOT,Keyboard Unit . Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_SIGN,Keyboard Unit +/- Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_BKS,Keyboard Unit BKS Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_SPC,Keyboard Unit SPC Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_MULTI,Keyboard Unit * Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_DIV,Keyboard Unit / (divide) Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_PLUS,Keyboard Unit + Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_MINUS,Keyboard Unit - Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_CLR,Keyboard Unit CLR Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_LEFT,Keyboard Unit Left Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_RIGHT,Keyboard Unit Right Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_ENT,Keyboard Unit ENTER Key,PushButton,,KEY,Keyboard key
+CPG,Keyboard unit (KU),CPG_KU_BRT,Scratchpad Keyboard Brightness Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Keyboard unit (KU),CPG_KU_DISPLAY,Keyboard Unit Display,String,,DISP,Display
+CPG,TEDAC display (CPG),CPG_TEDAC_TAD_SEL,TEDAC Display TAD Video Select Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_FCR_SEL,TEDAC Display FCR Video Select Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_PNV_SEL,TEDAC Display PNV Video Select Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_GS_SEL,TEDAC Display G/S Video Select Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_SYM,TEDAC Display SYM Rocker Switch,Springloaded_3PosTumb,Decrease / Off / Increase,T3M,3-position momentary toggle
+CPG,TEDAC display (CPG),CPG_TEDAC_BRT,TEDAC Display BRT Rocker Switch,Springloaded_3PosTumb,Decrease / Off / Increase,T3M,3-position momentary toggle
+CPG,TEDAC display (CPG),CPG_TEDAC_CON,TEDAC Display CON Rocker Switch,Springloaded_3PosTumb,Decrease / Off / Increase,T3M,3-position momentary toggle
+CPG,TEDAC display (CPG),CPG_TEDAC_RF,TEDAC Display R/F Rocker Switch,Springloaded_3PosTumb,Decrease / Off / Increase,T3M,3-position momentary toggle
+CPG,TEDAC display (CPG),CPG_TEDAC_EL,TEDAC Display EL Rocker Switch,Springloaded_3PosTumb,Decrease / Off / Increase,T3M,3-position momentary toggle
+CPG,TEDAC display (CPG),CPG_TEDAC_AZ,TEDAC Display AZ Rocker Switch,Springloaded_3PosTumb,Left / Off / Right,T3M,3-position momentary toggle
+CPG,TEDAC display (CPG),CPG_TEDAC_MULTI,TEDAC Display Asterisk (*) Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_BORESIGHT,TEDAC Display AZ/EL Boresight Enable Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_ACM,TEDAC Display ACM Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_FREEZE,TEDAC Display FREEZE Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_FILTER,TEDAC Display FILTER Button,PushButton,,PB,Pushbutton
+CPG,TEDAC display (CPG),CPG_TEDAC_FLIR_GAIN,TEDAC Display FLIR GAIN Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,TEDAC display (CPG),CPG_TEDAC_FLIR_LEV,TEDAC Display FLIR LEV Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,TEDAC display (CPG),CPG_TEDAC_DISP_MODE,TEDAC Display Mode Knob,Tumb,3 positions: OFF / NT / DAY,ROT,Rotary switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_TEDAC_L_IAT,Image AutoTrack/Offset Switch,Springloaded_3PosTumb,OFS / Off / IAT,T3M,3-position momentary toggle
+CPG,TEDAC left handgrip (CPG),CPG_LHG_TADS_FOV_UP_DN,TADS FOV Select Switch,Springloaded_3PosTumb,Medium / Off / Zoom,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_TADS_FOV_L_R,TADS FOV Select Switch,Springloaded_3PosTumb,Narrow / Off / Wide,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_TADS_SEL,TADS Sensor Select Switch,3PosTumb,DVO / TV / FLIR,T3,3-position toggle
+CPG,TEDAC left handgrip (CPG),CPG_LHG_STORE_UPDATE,STORE/Update Switch,Springloaded_3PosTumb,UPDT / Off / STORE,T3M,3-position momentary toggle
+CPG,TEDAC left handgrip (CPG),CPG_LHG_FCR_SCAN,FCR Scan Switch,Springloaded_3PosTumb,C / Off / S,T3M,3-position momentary toggle
+CPG,TEDAC left handgrip (CPG),CPG_LHG_CUED_SEARCH,CUED Search Button,PushButton,,PB,Pushbutton
+CPG,TEDAC left handgrip (CPG),CPG_LHG_LMC,Linear Motion Compensation Button,PushButton,,PB,Pushbutton
+CPG,TEDAC left handgrip (CPG),CPG_LHG_FCR_UP_DN,FCR Mode Switch,Springloaded_3PosTumb,ATM / Off / GTM,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_FCR_L_R,FCR Mode Switch,Springloaded_3PosTumb,TPM / Off / RMAP,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_WPN_UP_DN,Weapons Action Switch,Springloaded_3PosTumb,ATA / Off / GUN,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_WPN_L_R,Weapons Action Switch,Springloaded_3PosTumb,RKT / Off / MSL,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_CURSOR_UP_DN,Cursor Controller,Springloaded_3PosTumb,Down / Off / Up,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_CURSOR_L_R,Cursor Controller,Springloaded_3PosTumb,Left / Off / Right,HAT,Hat switch
+CPG,TEDAC left handgrip (CPG),CPG_LHG_CURSOR_ENT,"Cursor Controller, Enter",PushButton,,PB,Pushbutton
+CPG,TEDAC left handgrip (CPG),CPG_LHG_LR_BTN,Cursor Display Select (L/R) Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_SIGHT_UP_DN,Sight Select Switch,Springloaded_3PosTumb,LINK / Off / HMD,HAT,Hat switch
+CPG,TEDAC right handgrip (CPG),CPG_RHG_SIGHT_L_R,Sight Select Switch,Springloaded_3PosTumb,FCR / Off / TADS,HAT,Hat switch
+CPG,TEDAC right handgrip (CPG),CPG_RHG_LASER_TRACK,Laser Tracker Mode Switch,3PosTumb,M / O / A,T3,3-position toggle
+CPG,TEDAC right handgrip (CPG),CPG_RHG_FCR_SCAN_UP_DN,FCR Scan Size Switch,Springloaded_3PosTumb,Medium / Off / Zoom,HAT,Hat switch
+CPG,TEDAC right handgrip (CPG),CPG_RHG_FCR_SCAN_L_R,FCR Scan Size Switch,Springloaded_3PosTumb,Narrow / Off / Wide,HAT,Hat switch
+CPG,TEDAC right handgrip (CPG),CPG_RHG_C_SCOPE,C-Scope Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_FLIR_POL,FLIR Polarity Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_SIGHT_SLAVE,Sight Slave Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_DISP_ZOOM,Display Zoom Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_SPARE,Spare Switch,Springloaded_3PosTumb,Down / Off / Up,T3M,3-position momentary toggle
+CPG,TEDAC right handgrip (CPG),CPG_RHG_HDD_SW,HDD/HOD Select Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_ENTER,Cursor Enter Button,PushButton,,PB,Pushbutton
+CPG,TEDAC right handgrip (CPG),CPG_RHG_MAN_TRK_UP_DN,Sight Manual Tracker Controller (Up/Down),Springloaded_3PosTumb,Down / Off / Up,HAT,Hat switch
+CPG,TEDAC right handgrip (CPG),CPG_RHG_MAN_TRK_L_R,Sight Manual Tracker Controller (Left/Right),RockerSwitch,Left / Off / Right,HAT,Hat switch
+CPG,TEDAC right handgrip (CPG),CPG_RHG_IAT_POL,Image Auto Tracker Polarity Switch,3PosTumb,B / A / W,T3,3-position toggle
+CPG,NVS mode switch,CPG_NVS_MODE,NVS MODE Switch,3PosTumb,OFF / NORM / FIXED,T3,3-position toggle
+CPG,Processor select (CPG),CPG_PROC_SEL_SW,Processor Select Switch,3PosTumb,SP 1 / AUTO / SP 2,T3,3-position toggle
+CPG,Processor select (CPG),CPG_PROCESSOR_SP_1_L,Processor Select SP 1 Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Processor select (CPG),CPG_PROCESSOR_SP_2_L,Processor Select SP 2 Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_STORE_LW,"L TIP Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Left console: jettison panel,CPG_JETT_L_TIP_L,Jettison Left Tip Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_STORE_LO,"L OUTBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Left console: jettison panel,CPG_JETT_L_OUTBOARD_L,Jettison Left Outboard Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_STORE_LI,"L INBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Left console: jettison panel,CPG_JETT_L_INBOARD_L,Jettison Left Inboard Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_STORE_RI,"R INBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Left console: jettison panel,CPG_JETT_R_INBOARD_L,Jettison Right Inboard Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_STORE_RO,"R OUTBD Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Left console: jettison panel,CPG_JETT_R_OUTBOARD_L,Jettison Right Outboard Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_STORE_RW,"R TIP Station Select Pushbutton, ARM/SAFE",PushButton,,LPB,Lit pushbutton
+CPG,Left console: jettison panel,CPG_JETT_R_TIP_L,Jettison Right Tip Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: jettison panel,CPG_JETT_BTN,JETT Pushbutton,PushButton,,PB,Pushbutton
+CPG,Left console: EMERG HYD and TAIL WHEEL,CPG_EMERG_HYD_BTN,EMERG HYD Pushbutton,PushButton,,LPB,Lit pushbutton
+CPG,Left console: EMERG HYD and TAIL WHEEL,CPG_EMERG_HYD_L,Emergency Hydraulics Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: EMERG HYD and TAIL WHEEL,CPG_T_WHEEL_UNLOCK_BTN,"TAIL WHEEL Pushbutton, LOCK/UNLOCK",PushButton,,LPB,Lit pushbutton
+CPG,Left console: EMERG HYD and TAIL WHEEL,CPG_T_WHEEL_UNLOCK_L,Tail Wheel Unlock Indicator,IndicatorLight,,LAMP,Lamp
+CPG,Left console: power levers,CPG_ENG_L_PW_LVR,Power Lever Smoothly (Left),Potentiometer,,LVR,Lever
+CPG,Left console: power levers,CPG_ENG_R_PW_LVR,Power Lever Smoothly (Right),Potentiometer,,LVR,Lever
+CPG,COMM panel,CPG_COM_VHF_VOL,VHF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_VHF_PW,VHF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_UHF_VOL,UHF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_UHF_PW,UHF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_FM1_VOL,FM1 Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_FM1_PW,FM1 Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_FM2_VOL,FM2 Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_FM2_PW,FM2 Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_HF_VOL,HF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_HF_PW,HF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_IFF_VOL,IFF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_RLWR_VOL,RLWR Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_ATA_VOL,ATA Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_VCR_VOL,VCR Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_VCR_PW,VCR Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_ADF_VOL,ADF Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_ADF_PW,ADF Disable Knob,ToggleSwitch,In / Out,PULL,"Volume knob, pull to switch off"
+CPG,COMM panel,CPG_COM_MASTER_VOL,MASTER Volume Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_SENS_KNB,SENS Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,COMM panel,CPG_COM_VHF_SQL,VHF Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+CPG,COMM panel,CPG_COM_UHF_SQL,UHF Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+CPG,COMM panel,CPG_COM_FM1_SQL,FM1 Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+CPG,COMM panel,CPG_COM_FM2_SQL,FM2 Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+CPG,COMM panel,CPG_COM_HF_SQL,HF Squelch Switch,Springloaded_3PosTumb,DISABLE / Off / ENABLE,T3M,3-position momentary toggle
+CPG,COMM panel,CPG_COM_ICS_MODE,ICS Mode Switch,3PosTumb,HOT MIC / VOX / PTT,T3,3-position toggle
+CPG,COMM panel,CPG_COM_IDENT_BTN,IDENT Button,PushButton,,PB,Pushbutton
+CPG,Interior lights panel,CPG_INTL_SIGNAL_L_KNB,Signal Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Interior lights panel,CPG_INTL_PRIMARY_L_KNB,Primary Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Interior lights panel,CPG_INTL_FLOOD_L_KNB,Flood Lights Control Knob,Potentiometer,,POT,Knob (potentiometer)
+CPG,Interior lights panel,CPG_INTL_TEST_BTN,Light Test Button,PushButton,,PB,Pushbutton
+CPG,Interior lights panel,CPG_INT_PANEL_L,Panel Lighting (light green),Float,,LEVEL,Lighting level
+CPG,Interior lights panel,CPG_INT_FLOOD_L,Flood Lighting (light green),Float,,LEVEL,Lighting level
+CPG,Interior lights panel,CPG_SIGNAL_L,Signal Light (multi color),Float,,LEVEL,Lighting level
+CPG,Other cockpit controls,CPG_WIPER_SW,Wiper Control Switch,Tumb,4 positions: PARK / OFF / LO / HI,ROT,Rotary switch
+CPG,Other cockpit controls,CPG_DEFOG_BTN,Defog Button,PushButton,,PB,Pushbutton
+CPG,Other cockpit controls,CPG_CANOPY,Canopy,ToggleSwitch,CLOSE / OPEN,MSW,Microswitch
+CPG,Other cockpit controls,CPG_STICK_FOLD,Stick Folding,ToggleSwitch,UP / DOWN,T2,2-position toggle
+CPG,Cyclic grip,CPG_CYCLIC_TRIGGER_COVER,Weapons Trigger Guard,ToggleSwitch,,COV,Switch guard
+CPG,Cyclic grip,CPG_CYCLIC_TRIGGER,Weapons Trigger,Springloaded_3PosTumbWithRange,Off / Half / Full,TRG,Two-stage trigger
+CPG,Cyclic grip,CPG_CYCLIC_TRIM_UD,Force Trim/Hold Mode Switch U/D,Springloaded_3PosTumb,D / Off / R,HAT,Hat switch
+CPG,Cyclic grip,CPG_CYCLIC_TRIM_LR,Force Trim/Hold Mode Switch L/R,Springloaded_3PosTumb,AT / Off / A,HAT,Hat switch
+CPG,Cyclic grip,CPG_CYCLIC_WEAPON_UD,Weapons Action Switch U/D,Springloaded_3PosTumb,A / Off / G,HAT,Hat switch
+CPG,Cyclic grip,CPG_CYCLIC_WEAPON_LR,Weapons Action Switch L/R,Springloaded_3PosTumb,M / Off / R,HAT,Hat switch
+CPG,Cyclic grip,CPG_CYCLIC_SYMBOLOGY,Symbology Select Switch,Springloaded_3PosTumb,HB / Off / CT,T3M,3-position momentary toggle
+CPG,Cyclic grip,CPG_CYCLIC_SYMBOLOGY_PRESS,Symbology Select Switch - Depress,PushButton,,PB,Pushbutton
+CPG,Cyclic grip,CPG_CYCLIC_RTS,PTT/RTS Switch -,Springloaded_3PosTumb,RADIO / Off / ICS,T3M,3-position momentary toggle
+CPG,Cyclic grip,CPG_CYCLIC_RTS_PRESS,PTT/RTS Switch - Depress,InputOnlyPushButton,,MSW,Microswitch
+CPG,Cyclic grip,CPG_CYCLIC_FMC_RELEASE,FMC Release Button,PushButton,,PB,Pushbutton
+CPG,Cyclic grip,CPG_CYCLIC_CHAFF,Chaff Dispense,PushButton,,PB,Pushbutton
+CPG,Cyclic grip,CPG_CYCLIC_FLARE,Flare Dispense,PushButton,,PB,Pushbutton
+CPG,Cyclic grip,CPG_CYCLIC_ATA_CAGE,ATA Missile Cage/Uncage Button,PushButton,,PB,Pushbutton
+CPG,Collective flight grip,CPG_COLLECTIVE_JETTISON_COVER,Emergency Jettison Guard,ToggleSwitch,,COV,Switch guard
+CPG,Collective flight grip,CPG_COLLECTIVE_JETTISON,Emergency Jettison Switch,PushButton,,GPB,Guarded pushbutton
+CPG,Collective flight grip,CPG_COLLECTIVE_NVS_SELECT,NVS Select Switch,Springloaded_3PosTumb,PNVS / Off / TADS,T3M,3-position momentary toggle
+CPG,Collective flight grip,CPG_COLLECTIVE_BS_PLRT,Boresight/Polarity Switch,Springloaded_3PosTumb,B/S / Off / PLRT,T3M,3-position momentary toggle
+CPG,Collective flight grip,CPG_COLLECTIVE_STAB_CONTROL,Stabilator Control Switch,Springloaded_3PosTumb,NU / Off / ND,T3M,3-position momentary toggle
+CPG,Collective flight grip,CPG_COLLECTIVE_STAB_RESET,Stabilator Control Switch - Reset,PushButton,,PB,Pushbutton
+CPG,Collective flight grip,CPG_COLLECTIVE_SEARCHLIGHT,Searchlight,Springloaded_3PosTumb,STOW / Off / ON,T3M,3-position momentary toggle
+CPG,Collective flight grip,CPG_COLLECTIVE_SEARCHLIGHT_UD,Searchlight Position U/D,Springloaded_3PosTumb,RET / Off / EXT,HAT,Hat switch
+CPG,Collective flight grip,CPG_COLLECTIVE_SEARCHLIGHT_LR,Searchlight Position L/R,Springloaded_3PosTumb,L / Off / R,HAT,Hat switch
+CPG,Collective flight grip,CPG_COLLECTIVE_CHOP_COVER,CHOP Button Guard,ToggleSwitch,,COV,Switch guard
+CPG,Collective flight grip,CPG_COLLECTIVE_CHOP,CHOP Button,PushButton,,GPB,Guarded pushbutton
+CPG,Collective flight grip,CPG_COLLECTIVE_TAIL_WHEEL,Tail Wheel Lock/Unlock,PushButton,,PB,Pushbutton
+CPG,Collective flight grip,CPG_COLLECTIVE_BUCS_COVER,BUCS Trigger Guard,ToggleSwitch,,COV,Switch guard
+CPG,Collective flight grip,CPG_COLLECTIVE_BUCS,BUCS Trigger,PushButton,,GPB,Guarded pushbutton
+CPG,Collective mission grip,CPG_COLLECTIVE_FCR_SCAN_SIZE_UD,FCR Scan Size Switch U/D,Springloaded_3PosTumb,M / Off / Z,HAT,Hat switch
+CPG,Collective mission grip,CPG_COLLECTIVE_FCR_SCAN_SIZE_LR,FCR Scan Size Switch L/R,Springloaded_3PosTumb,N / Off / W,HAT,Hat switch
+CPG,Collective mission grip,CPG_COLLECTIVE_SIGHT_SELECT_UD,Sight Select Switch U/D,Springloaded_3PosTumb,LINK / Off / HMD,HAT,Hat switch
+CPG,Collective mission grip,CPG_COLLECTIVE_SIGHT_SELECT_LR,Sight Select Switch L/R,Springloaded_3PosTumb,FCR / Off / TADS,HAT,Hat switch
+CPG,Collective mission grip,CPG_COLLECTIVE_FCR_MODE_UD,FCR Mode Switch U/D,Springloaded_3PosTumb,ATM / Off / GTM,HAT,Hat switch
+CPG,Collective mission grip,CPG_COLLECTIVE_FCR_MODE_LR,FCR Mode Switch L/R,Springloaded_3PosTumb,TPM / Off / RMAP,HAT,Hat switch
+CPG,Collective mission grip,CPG_COLLECTIVE_CURSOR_UD,Cursor Controller U/D,Potentiometer,,STK,Thumbstick
+CPG,Collective mission grip,CPG_COLLECTIVE_CURSOR_LR,Cursor Controller L/R,Potentiometer,,STK,Thumbstick
+CPG,Collective mission grip,CPG_COLLECTIVE_CURSOR_ENTER,Cursor Enter,PushButton,,PB,Pushbutton
+CPG,Collective mission grip,CPG_COLLECTIVE_ALT_CURSOR_ENTER,Alternate Cursor Enter,PushButton,,PB,Pushbutton
+CPG,Collective mission grip,CPG_COLLECTIVE_CURSOR_DISPLAY,Cursor Display Select Button,PushButton,,PB,Pushbutton
+CPG,Collective mission grip,CPG_COLLECTIVE_FCR_SCAN,FCR Scan Switch,Springloaded_3PosTumb,Continuous / Off / Single,T3M,3-position momentary toggle
+CPG,Collective mission grip,CPG_COLLECTIVE_CUED_SEARCH,CUED Search Switch,PushButton,,PB,Pushbutton
+CPG,Collective mission grip,CPG_COLLECTIVE_MISSILE_ADVANCE,Missile Advance Switch,PushButton,,PB,Pushbutton
