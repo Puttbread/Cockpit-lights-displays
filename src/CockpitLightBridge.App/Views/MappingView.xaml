@@ -1,0 +1,127 @@
+<UserControl x:Class="CockpitLightBridge.App.Views.MappingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Name="Root" Background="#F7F8FA">
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVisibility" />
+    </UserControl.Resources>
+
+    <DockPanel Margin="10">
+        <!-- Header -->
+        <Border DockPanel.Dock="Top" Background="White" BorderBrush="#DDE1E6" BorderThickness="1" CornerRadius="4" Padding="12,10" Margin="0,0,0,10">
+            <StackPanel>
+                <TextBlock Text="{Binding Title}" FontWeight="SemiBold" FontSize="13" TextWrapping="Wrap" />
+                <TextBlock Foreground="#6B737D" TextWrapping="Wrap" Margin="0,4,0,8"
+                           Text="Each aircraft has its own mapping. One light can drive several outputs, and several lights can share one output (the brightest wins). Tip: right-click a light on the Lights tab and choose 'Map to output'." />
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                        <Button Content="Add mapping" Command="{Binding AddCommand}" FontWeight="SemiBold" IsEnabled="{Binding HasProfile}" />
+                        <Button Content="Remove all" Command="{Binding ClearCommand}" />
+                        <Button Content="Open mappings folder" Command="{Binding OpenFolderCommand}" />
+                    </StackPanel>
+                    <TextBlock Text="Find:" Style="{StaticResource FieldLabel}" />
+                    <TextBox Width="220" HorizontalAlignment="Left" Text="{Binding Filter, UpdateSourceTrigger=PropertyChanged}" />
+                </DockPanel>
+            </StackPanel>
+        </Border>
+
+        <TextBlock DockPanel.Dock="Top" Foreground="#C62828" FontWeight="SemiBold" Margin="2,0,0,8"
+                   Text="There are no boards yet. Add a controller and its boards on the Outputs tab first."
+                   Visibility="{Binding HasBoards, Converter={StaticResource InverseBoolToVisibility}}" />
+
+        <DataGrid ItemsSource="{Binding Rows}" SelectedItem="{Binding SelectedRow}" AutoGenerateColumns="False"
+                  CanUserAddRows="False" CanUserDeleteRows="False" CanUserReorderColumns="False" CanUserSortColumns="False"
+                  HeadersVisibility="Column" SelectionMode="Single" GridLinesVisibility="Horizontal"
+                  HorizontalGridLinesBrush="#EEF0F3" BorderBrush="#DDE1E6" RowHeight="30"
+                  EnableRowVirtualization="True" VirtualizingPanel.VirtualizationMode="Standard">
+            <DataGrid.RowStyle>
+                <Style TargetType="DataGridRow">
+                    <Setter Property="Visibility" Value="{Binding IsVisible, Converter={StaticResource BoolToVisibility}}" />
+                    <Style.Triggers>
+                        <Trigger Property="IsKeyboardFocusWithin" Value="True">
+                            <Setter Property="IsSelected" Value="True" />
+                        </Trigger>
+                    </Style.Triggers>
+                </Style>
+            </DataGrid.RowStyle>
+            <DataGrid.Columns>
+                <DataGridTemplateColumn Header="" Width="28">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Grid Width="12" Height="12" ToolTip="The light in the simulator right now">
+                                <Ellipse Fill="#D5D9DF" />
+                                <Ellipse Fill="#F2A900" Opacity="{Binding Level}" />
+                            </Grid>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Simulator light" Width="3*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <ComboBox ItemsSource="{Binding DataContext.LightOptions, ElementName=Root}" DisplayMemberPath="Label" SelectedValuePath="Id"
+                                      SelectedValue="{Binding LightId, UpdateSourceTrigger=PropertyChanged}" IsTextSearchEnabled="True" Padding="4,1" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Board" Width="2*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <ComboBox ItemsSource="{Binding DataContext.BoardOptions, ElementName=Root}" DisplayMemberPath="Label" SelectedValuePath="Id"
+                                      SelectedValue="{Binding BoardId, UpdateSourceTrigger=PropertyChanged}" Padding="4,1" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Output" Width="1.5*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <ComboBox ItemsSource="{Binding OutputOptions}" DisplayMemberPath="Label" SelectedValuePath="Index"
+                                      SelectedValue="{Binding Output, UpdateSourceTrigger=PropertyChanged}" Padding="4,1" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Invert" Width="50">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding Invert, UpdateSourceTrigger=PropertyChanged}" HorizontalAlignment="Center" Margin="0"
+                                      ToolTip="LED on when the light is off" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Blink" Width="70">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <ComboBox ItemsSource="{Binding DataContext.BlinkOptions, ElementName=Root}" SelectedItem="{Binding Blink, UpdateSourceTrigger=PropertyChanged}" Padding="4,1"
+                                      ToolTip="Blink while the light is on (Slow 1 Hz, Fast 3 Hz)" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Dim with" Width="2*">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <ComboBox ItemsSource="{Binding DataContext.DimOptions, ElementName=Root}" DisplayMemberPath="Label" SelectedValuePath="Id"
+                                      SelectedValue="{Binding DimWithLightId, UpdateSourceTrigger=PropertyChanged}" Padding="4,1"
+                                      ToolTip="Scale the brightness by a dimmer from the sim, e.g. the panel or annunciator brightness knob" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="Intensity" Width="120">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <DockPanel ToolTip="Brightness when fully on, for this mapping">
+                                <TextBlock DockPanel.Dock="Right" Text="{Binding IntensityPercent, StringFormat={}{0}%}" Width="34" TextAlignment="Right" VerticalAlignment="Center" />
+                                <Slider Minimum="0" Maximum="100" Value="{Binding IntensityPercent}" IsSnapToTickEnabled="True" TickFrequency="5" VerticalAlignment="Center" />
+                            </DockPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+                <DataGridTemplateColumn Header="" Width="34">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="✕" Command="{Binding DeleteCommand}" Padding="6,0" Margin="0" ToolTip="Remove this mapping" />
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

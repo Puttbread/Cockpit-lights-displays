@@ -1,13 +1,13 @@
 # Cockpit Light Bridge
 
 A Windows utility that reads cockpit light states (annunciators, warning lights, lit buttons,
-backlight levels) live from **DCS World** and **X-Plane 12** and shows them as a lamp panel.
-Later phases will send the same states to a custom LED controller board over USB.
+backlight levels) live from **DCS World** and **X-Plane 12**, shows them as a lamp panel, and
+drives real LEDs in your cockpit through an Arduino (Nano or Leonardo) and DM13A LED-driver boards.
 
 | Phase | What | Status |
 |---|---|---|
 | 1 | Read lights from DCS (DCS-BIOS) and X-Plane 12, live lamp view, demo mode, sim emulator | **Done** |
-| 2 | Map lights to board outputs, per-aircraft profiles, USB serial output, board firmware | Next |
+| 2 | Map lights to board outputs, per-aircraft profiles, USB serial output, board firmware | **Done** |
 | 3 | Custom carrier PCB (off-the-shelf microcontroller module + LED drivers) | Planned |
 
 ## Running it
@@ -20,7 +20,9 @@ Pick a simulator at the top, check its settings and press **Connect**. Lamps lig
 changes them; hover a lamp to see its ID, data source and raw value. The left-hand list filters by
 panel; there's also a search box and an "only show lit" filter.
 
-Settings are saved in `%AppData%\CockpitLightBridge\settings.json`.
+Settings are saved in `%AppData%\CockpitLightBridge\settings.json`. The hardware setup is in
+`hardware.json` in the same folder, and the light mappings are in its `mappings` folder (one
+file per simulator and aircraft).
 
 ### DCS World
 
@@ -95,6 +97,47 @@ To test the DCS path with the bundled sample aircraft, set the app's DCS-BIOS JS
 `samples\dcs-bios-json` folder next to the exe. With `--json` pointing at your real DCS-BIOS
 folder, the app shows the real aircraft's lights.
 
+## Driving LEDs (Phase 2)
+
+The hardware: an Arduino Nano or Leonardo on a carrier board with 4 ports, each driving a chain
+of DM13A daughter boards (16 LEDs per chip, up to 16 chips per Arduino). See
+**[docs/wiring.md](docs/wiring.md)** for pinouts, connectors, power and cable lengths, and
+**[docs/protocol.md](docs/protocol.md)** for the USB protocol.
+
+1. **Flash the firmware.** In the Arduino IDE, open
+   `firmware/CockpitLightBridge/CockpitLightBridge.ino`, choose *Arduino Nano* or *Arduino
+   Leonardo* and click Upload. It needs no extra libraries.
+2. **Outputs tab: describe the hardware.**
+   - Each *controller* is one Arduino. Pick its COM port. `VIRTUAL` is a simulated board inside
+     the app, so you can set everything up before the hardware exists.
+   - Add its *daughter boards*: name, port (1–4), number of DM13A chips. List them in chain
+     order: the board plugged into the carrier first.
+   - The status turns green once the board answers. **Walk** lights one LED at a time, and the
+     app names the board and output it is lighting, so you can check the wiring. **Check
+     chains** counts the chips on each port (this needs the optional RETURN wire).
+   - Click any output to name it, set a brightness **trim** (to balance bright green or white
+     LEDs against dim red ones), or light only that one.
+3. **Mapping tab: connect lights to outputs.** Connect to a simulator (or the demo) first, so
+   the app knows the aircraft. Then add mappings: simulator light → board → output. Options:
+   - *Invert*: the LED is on when the light is off.
+   - *Blink*: slow or fast.
+   - *Dim with*: follow a sim dimmer knob, such as the panel or annunciator brightness.
+   - *Intensity*: a brightness for this mapping only.
+
+   A quicker way: right-click a lamp on the **Lights** tab → *Map to an output…* picks the next
+   free output. Each aircraft keeps its own mapping, and the right one loads when you switch
+   aircraft.
+4. **Safety:** the board turns its LEDs off if the app stops sending for 3 s (the failsafe,
+   adjustable), and it runs a short lamp test at power-up.
+
+### Firmware tests (Linux, optional)
+
+`firmware/tools/test_firmware.sh` builds the real firmware with avr-gcc. It then runs it in the
+**simavr** AVR simulator, with modelled DM13A chains, and drives it with the app's own
+connection code. 14 tests check brightness, chain order, multi-port latching, the failsafe,
+the lamp test, the chain check and error handling. It needs `gcc-avr avr-libc libelf-dev
+pkg-config git` and the .NET 8 SDK.
+
 ## Building from source
 
 Requires the .NET 8 SDK (Windows, or Linux/macOS for the library, tools and tests).
@@ -114,9 +157,15 @@ src/CockpitLightBridge.Core       Simulator readers, no UI (works on any OS)
   Sources/DcsBios/                DCS-BIOS stream parser, memory map, control-reference JSON reader
   Sources/XPlane/                 RREF protocol, light profiles, X-Plane source
   Sources/Demo/                   Animated demo aircraft
-src/CockpitLightBridge.App        WPF Windows app (live lamp panel)
+  Hardware/                       Board protocol (COBS + CRC), hardware setup, mappings, output engine,
+                                  serial connection + virtual board
+src/CockpitLightBridge.App        WPF Windows app (Lights / Outputs / Mapping tabs)
+firmware/CockpitLightBridge       Arduino firmware (Nano / Leonardo, up to 4 ports × DM13A chains)
+firmware/test, firmware/tools     simavr test harness and build/test scripts
 tools/CockpitLightBridge.SimEmulator   Fake DCS-BIOS / fake X-Plane for testing
 tests/CockpitLightBridge.Core.Tests    Unit and end-to-end tests
+tests/CockpitLightBridge.Firmware.Tests  Firmware tests in the AVR simulator (skipped unless set up)
+docs/                             Protocol and wiring guide
 profiles/xplane                   Bundled X-Plane light profiles
 samples/dcs-bios-json             Sample DCS-BIOS control reference ("LightBridgeDemo" aircraft)
 ```
@@ -131,4 +180,8 @@ samples/dcs-bios-json             Sample DCS-BIOS control reference ("LightBridg
   X-Plane replies with `(index, float)` pairs at that rate. Subscriptions are re-sent if X-Plane
   restarts, and cancelled when you disconnect.
 - Each source fills a `LightSet` (definitions + latest values, 0–1 brightness per light). The UI
-  reads it 30 times a second; phase 2's USB output will read the same thing.
+  reads it 30 times a second.
+- **Outputs:** 30 times a second the output engine turns each mapped light into an output brightness
+  (invert → blink → dimmer → intensity → trim → master → gamma 2.2). It sends each controller only
+  the outputs that changed, plus a full refresh each second and keepalives. The firmware shifts
+  them out to the DM13A chains, dimming them with binary-code modulation.

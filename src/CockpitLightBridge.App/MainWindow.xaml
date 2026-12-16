@@ -3,16 +3,24 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:local="clr-namespace:CockpitLightBridge.App"
         xmlns:vm="clr-namespace:CockpitLightBridge.App.ViewModels"
+        xmlns:views="clr-namespace:CockpitLightBridge.App.Views"
         Title="Cockpit Light Bridge" Width="1200" Height="780" MinWidth="820" MinHeight="480"
         Background="{StaticResource PanelBrush}" FontFamily="Segoe UI" FontSize="12">
     <Window.Resources>
         <BooleanToVisibilityConverter x:Key="BoolToVisibility" />
-        <local:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibility" />
 
         <!-- One cockpit lamp / annunciator tile -->
         <DataTemplate x:Key="LampTemplate" DataType="{x:Type vm:LampViewModel}">
             <Border Width="132" Height="54" Margin="4" CornerRadius="4" ToolTip="{Binding ToolTip}"
-                    Background="{StaticResource LampBezelBrush}" BorderBrush="{StaticResource LampEdgeBrush}" BorderThickness="1">
+                    Background="{StaticResource LampBezelBrush}" BorderBrush="{StaticResource LampEdgeBrush}" BorderThickness="1"
+                    Tag="{Binding DataContext, RelativeSource={RelativeSource AncestorType=Window}}">
+                <Border.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="Map to an output…" Command="{Binding PlacementTarget.Tag.MapLampCommand, RelativeSource={RelativeSource AncestorType=ContextMenu}}" CommandParameter="{Binding}" />
+                        <MenuItem Header="Remove its mappings" Command="{Binding PlacementTarget.Tag.UnmapLampCommand, RelativeSource={RelativeSource AncestorType=ContextMenu}}" CommandParameter="{Binding}"
+                                  IsEnabled="{Binding IsMapped}" />
+                    </ContextMenu>
+                </Border.ContextMenu>
                 <Grid>
                     <!-- Lit face: opacity follows brightness; only shown (with its glow) while lit -->
                     <Border x:Name="Face" Margin="3" CornerRadius="2" Background="{Binding FillBrush}" Opacity="{Binding Level}" Visibility="Collapsed">
@@ -25,6 +33,9 @@
                                HorizontalAlignment="Center" VerticalAlignment="Center" Margin="8,2" />
                     <TextBlock Text="{Binding LevelText}" Foreground="{Binding TextBrush}" FontSize="9"
                                HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,6,4" />
+                    <!-- Where it goes on the hardware -->
+                    <TextBlock Text="{Binding MappedText}" Foreground="#5FB0FF" FontSize="8.5" TextTrimming="CharacterEllipsis" MaxWidth="90"
+                               HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,2,0,0" />
                 </Grid>
             </Border>
             <DataTemplate.Triggers>
@@ -87,8 +98,10 @@
             </StackPanel>
         </Border>
 
+        <TabControl Grid.Row="1" SelectedIndex="{Binding SelectedTab}" BorderThickness="0" Padding="0" Background="{StaticResource PanelBrush}">
+        <TabItem Header="  Lights  ">
         <!-- Main area: categories on the left, lamps on the right -->
-        <Grid Grid.Row="1">
+        <Grid>
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="230" />
                 <ColumnDefinition Width="*" />
@@ -153,6 +166,28 @@
                 </StackPanel>
             </Grid>
         </Grid>
+
+        </TabItem>
+        <TabItem Header="  Outputs  ">
+            <DockPanel>
+                <TextBlock DockPanel.Dock="Top" Text="{Binding HardwareError}" Foreground="White" Background="#C62828" Padding="10,6" TextWrapping="Wrap">
+                    <TextBlock.Style>
+                        <Style TargetType="TextBlock">
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding HardwareError}" Value="">
+                                    <Setter Property="Visibility" Value="Collapsed" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </TextBlock.Style>
+                </TextBlock>
+                <views:OutputsView DataContext="{Binding Hardware}" />
+            </DockPanel>
+        </TabItem>
+        <TabItem Header="  Mapping  ">
+            <views:MappingView DataContext="{Binding Mapping}" />
+        </TabItem>
+        </TabControl>
 
         <!-- Status bar -->
         <Border Grid.Row="2" Background="{StaticResource ToolbarBrush}" BorderBrush="{StaticResource ToolbarBorderBrush}" BorderThickness="0,1,0,0" Padding="12,6">

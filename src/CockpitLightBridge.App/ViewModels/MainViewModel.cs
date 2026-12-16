@@ -6,6 +6,7 @@ using System.Windows.Data;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Threading;
+using CockpitLightBridge.Core.Hardware;
 using CockpitLightBridge.Core.Model;
 using CockpitLightBridge.Core.Sources;
 using CockpitLightBridge.Core.Sources.DcsBios;
@@ -28,6 +29,11 @@ public sealed class MainViewModel : ObservableObject, IDisposable
     private readonly AppSettings _settings;
     private readonly DispatcherTimer _timer;
     private readonly Stopwatch _rateClock = Stopwatch.StartNew();
+    private readonly Stopwatch _clock = Stopwatch.StartNew();
+    private readonly OutputManager _outputs;
+    private readonly string _hardwarePath = Path.Combine(AppSettings.DataFolder, "hardware.json");
+    private string _hardwareError = "";
+    private int _selectedTab;
     private ISimSource? _source;
     private LightSet? _shownSet;
     private long _lastPacketCount;
@@ -73,6 +79,16 @@ public sealed class MainViewModel : ObservableObject, IDisposable
         OpenProfilesFolderCommand = new RelayCommand(OpenProfilesFolder);
         ReloadProfilesCommand = new RelayCommand(LoadProfiles, () => IsNotConnected);
 
+        // Hardware (Outputs tab) and mappings (Mapping tab).
+        var setup = LoadHardware();
+        _outputs = new OutputManager(setup);
+        Mapping = new MappingViewModel(new MappingStore(Path.Combine(AppSettings.DataFolder, "mappings")), setup);
+        Hardware = new HardwareViewModel(_outputs, SaveHardware) { MappedLightsLookup = Mapping.LightsOn };
+        Mapping.MappingsChanged += OnMappingsChanged;
+        _outputs.Start();
+        MapLampCommand = new RelayCommand<LampViewModel>(MapLamp);
+        UnmapLampCommand = new RelayCommand<LampViewModel>(l => Mapping.RemoveMappingsFor(l.Id));
+
         LoadProfiles();
         _selectedProfile = Profiles.FirstOrDefault(p => PathsEqual(p.Path, settings.XPlane.ProfilePath)) ?? Profiles.FirstOrDefault();
 
@@ -104,6 +120,75 @@ public sealed class MainViewModel : ObservableObject, IDisposable
     public ICommand BrowseProfileCommand { get; }
     public ICommand OpenProfilesFolderCommand { get; }
     public ICommand ReloadProfilesCommand { get; }
+    public ICommand MapLampCommand { get; }
+    public ICommand UnmapLampCommand { get; }
+
+    // ---- Outputs and mapping ---------------------------------------------------------
+
+    public HardwareViewModel Hardware { get; }
+    public MappingViewModel Mapping { get; }
+
+    /// <summary>0 = Lights, 1 = Outputs, 2 = Mapping.</summary>
+    public int SelectedTab { get => _selectedTab; set => Set(ref _selectedTab, value); }
+
+    /// <summary>Shown if hardware.json couldn't be read.</summary>
+    public string HardwareError { get => _hardwareError; private set => Set(ref _hardwareError, value); }
+
+    private string SimulatorKey => SourceKind switch
+    {
+        SourceKind.Dcs => "DCS",
+        SourceKind.XPlane => "X-Plane",
+        _ => "Demo",
+    };
+
+    private HardwareSetup LoadHardware()
+    {
+        HardwareSetup setup;
+        try
+        {
+            setup = HardwareSetup.Load(_hardwarePath);
+        }
+        catch (Exception ex) when (ex is IOException or System.Text.Json.JsonException or UnauthorizedAccessException)
+        {
+            HardwareError = $"Could not read {_hardwarePath} ({ex.Message}). Started with an empty setup; the file is kept until you change something.";
+            setup = new HardwareSetup();
+        }
+        if (setup.Controllers.Count == 0)
+        {
+            // A starting point: a virtual controller (no hardware needed) with one board.
+            var controller = new ControllerSetup { Name = "Controller 1" };
+            controller.Boards.Add(new BoardSetup { Name = "Board 1", Port = 1, Chips = 1 });
+            setup.Controllers.Add(controller);
+        }
+        return setup;
+    }
+
+    private void SaveHardware()
+    {
+        try
+        {
+            _outputs.Setup.Save(_hardwarePath);
+            HardwareError = "";
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+            HardwareError = $"Could not save {_hardwarePath}: {ex.Message}";
+        }
+        Mapping.RebuildBoards();
+        OnMappingsChanged();
+    }
+
+    private void OnMappingsChanged()
+    {
+        foreach (var lamp in Lamps) lamp.MappedText = Mapping.MappedTextFor(lamp.Id);
+        Hardware.RefreshMappedLights();
+    }
+
+    private void MapLamp(LampViewModel lamp)
+    {
+        if (Mapping.AddMapping(lamp.Id) is null) return;
+        SelectedTab = 2;
+    }
 
     // ---- Source settings -------------------------------------------------------------
 
@@ -226,6 +311,11 @@ public sealed class MainViewModel : ObservableObject, IDisposable
 
     private void Refresh()
     {
+        // LED outputs run whether or not a simulator is connected (test patterns, failsafe off).
+        var t = _clock.Elapsed.TotalSeconds;
+        _outputs.Update(_shownSet, Mapping.HasProfile ? Mapping.Profile : null, t);
+        Hardware.Refresh();
+
         var source = _source;
         if (source is null) return;
 
@@ -250,6 +340,7 @@ public sealed class MainViewModel : ObservableObject, IDisposable
             _ => StoppedBrush,
         };
 
+        if (SelectedTab == 2) Mapping.Refresh(LevelOf);
         if (++_tick % 8 == 0) UpdateCategoryCounts();
 
         if (_rateClock.Elapsed.TotalSeconds >= 1)
@@ -261,8 +352,19 @@ public sealed class MainViewModel : ObservableObject, IDisposable
         }
     }
 
+    private double LevelOf(string lightId)
+    {
+        var set = _shownSet;
+        if (set is null) return 0;
+        _indexById ??= Enumerable.Range(0, set.Count).GroupBy(i => set.Lights[i].Id).ToDictionary(g => g.Key, g => g.First());
+        return _indexById.TryGetValue(lightId, out var i) ? set.GetLevel(i) : 0;
+    }
+
+    private Dictionary<string, int>? _indexById;
+
     private void ShowLightSet(LightSet? set)
     {
+        _indexById = null;
         _shownSet = set;
         var selected = SelectedCategory?.Name;
 
@@ -284,6 +386,8 @@ public sealed class MainViewModel : ObservableObject, IDisposable
         SelectedCategory = Categories.FirstOrDefault(c => c.Name == selected) ?? Categories[0];
 
         AircraftName = set?.AircraftName ?? "";
+        if (set is not null) Mapping.Load(SimulatorKey, set);
+        OnMappingsChanged();
         OnPropertyChanged(nameof(SummaryText));
         OnPropertyChanged(nameof(HasLamps));
     }
@@ -370,6 +474,8 @@ public sealed class MainViewModel : ObservableObject, IDisposable
         _timer.Stop();
         SaveSettings();
         _source?.Dispose();
+        // Sends nothing more: each board's failsafe turns its LEDs off shortly after.
+        _outputs.Dispose();
     }
 
     private static bool PathsEqual(string? a, string? b) =>

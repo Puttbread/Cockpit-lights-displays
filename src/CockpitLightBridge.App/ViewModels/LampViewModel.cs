@@ -11,6 +11,7 @@ public sealed class LampViewModel : ObservableObject
     private double _level;
     private double _rawValue;
     private bool _isLit;
+    private string _mappedText = "";
 
     public LampViewModel(int index, LightDefinition light)
     {
@@ -51,6 +52,15 @@ public sealed class LampViewModel : ObservableObject
         }
     }
 
+    /// <summary>Where this light goes on the hardware, e.g. "→ Glareshield 3".</summary>
+    public string MappedText
+    {
+        get => _mappedText;
+        set { if (Set(ref _mappedText, value)) OnPropertyChanged(nameof(IsMapped)); }
+    }
+
+    public bool IsMapped => MappedText.Length > 0;
+
     public Brush TextBrush => IsLit ? LitTextBrush : UnlitTextBrush;
 
     /// <summary>Percentage shown on dimmable lights.</summary>
@@ -80,20 +90,42 @@ public sealed class LampViewModel : ObservableObject
         IsLit = level > 0.02;
     }
 
-    private static Color ToMediaColor(LightColor color) => color switch
-    {
-        LightColor.Red => Color.FromRgb(0xFF, 0x3B, 0x30),
-        LightColor.Green => Color.FromRgb(0x3D, 0xF5, 0x6B),
-        LightColor.Yellow => Color.FromRgb(0xFF, 0xE6, 0x3B),
-        LightColor.White => Color.FromRgb(0xF2, 0xF2, 0xEA),
-        LightColor.Blue => Color.FromRgb(0x4D, 0xA6, 0xFF),
-        _ => Color.FromRgb(0xFF, 0xA5, 0x1F), // amber
-    };
+    private static Color ToMediaColor(LightColor color) => LampColors.Color(color);
 
     private static T Freeze<T>(T freezable) where T : System.Windows.Freezable
     {
         freezable.Freeze();
         return freezable;
+    }
+}
+
+/// <summary>The screen colour used for each lamp colour.</summary>
+public static class LampColors
+{
+    private static readonly Dictionary<LightColor, Brush> Brushes = new();
+
+    public static Color Color(LightColor color) => color switch
+    {
+        LightColor.Red => System.Windows.Media.Color.FromRgb(0xFF, 0x3B, 0x30),
+        LightColor.Green => System.Windows.Media.Color.FromRgb(0x3D, 0xF5, 0x6B),
+        LightColor.Yellow => System.Windows.Media.Color.FromRgb(0xFF, 0xE6, 0x3B),
+        LightColor.White => System.Windows.Media.Color.FromRgb(0xF2, 0xF2, 0xEA),
+        LightColor.Blue => System.Windows.Media.Color.FromRgb(0x4D, 0xA6, 0xFF),
+        _ => System.Windows.Media.Color.FromRgb(0xFF, 0xA5, 0x1F), // amber
+    };
+
+    public static Brush Brush(LightColor color)
+    {
+        lock (Brushes)
+        {
+            if (!Brushes.TryGetValue(color, out var brush))
+            {
+                brush = new SolidColorBrush(Color(color));
+                brush.Freeze();
+                Brushes[color] = brush;
+            }
+            return brush;
+        }
     }
 }
 
