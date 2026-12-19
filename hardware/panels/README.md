@@ -2,7 +2,8 @@
 
 Cut-and-engrave drawings for the Apache cockpit panels, for a laser cutter, CNC router or a
 cutting service. Every panel's switches, lamps and DCS-BIOS names are listed in
-[ah-64d/parts.md](ah-64d/parts.md).
+[ah-64d/parts.md](ah-64d/parts.md), and what to buy for both cockpits is in
+[ah-64d/shopping-list.md](ah-64d/shopping-list.md) (also as CSV).
 
 > **These are estimates.** They aren't copies of the real Apache panels: see
 > [How accurate are they?](#how-accurate-are-they). They suit a cockpit that looks and works like

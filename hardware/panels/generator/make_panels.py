@@ -20,15 +20,17 @@ sys.path.insert(0, HERE)
 
 from panel_lib import PARTS, Panel, write_dxf, write_svg  # noqa: E402
 import ah64d  # noqa: E402
+import shopping  # noqa: E402
 
 HW = os.path.dirname(os.path.dirname(HERE))
 ROOT = os.path.dirname(HW)
 OUT = os.path.join(HW, "panels", "ah-64d")
 
 
-def known_names():
+def controls():
+    """{DCS-BIOS name: part code} from docs/ah-64d-controls.csv."""
     with open(os.path.join(ROOT, "docs", "ah-64d-controls.csv"), encoding="utf-8") as f:
-        return {row["DCS-BIOS name"] for row in csv.DictReader(f)}
+        return {row["DCS-BIOS name"]: row["Part code"] for row in csv.DictReader(f)}
 
 
 def seats_of(p: Panel, names: set[str]) -> list[str]:
@@ -77,7 +79,8 @@ def caps_sheet(panels: list[Panel]) -> Panel:
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    names = known_names()
+    codes = controls()
+    names = set(codes)
     panels = ah64d.all_panels()
     problems = []
     rows = []
@@ -116,6 +119,12 @@ def main():
         md.append("")
     with open(os.path.join(OUT, "parts.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(md))
+
+    def codes_of(e, seat):
+        return [codes[i.replace("{S}", seat).replace("{LR}", "L")] for i in e.ids]
+
+    shopping.write(rows, codes_of, sheet.w * sheet.h / 1e6, os.path.join(OUT, "shopping-list.md"),
+                   os.path.join(OUT, "shopping-list.csv"))
 
     print(f"{len(panels)} panels, {sum(len(p.elements) for p in panels)} parts, caps sheet {sheet.h:.0f} mm tall")
     for m in problems:
